@@ -283,8 +283,9 @@ export function routineEquipment(routine) {
   }
   const meta = STARTER_META[routine.id];
   (meta?.extraEquipment || []).forEach((t) => tags.add(t));
-  if (tags.size > 1) { tags.delete('No equipment'); tags.delete('Towel (optional)'); }
-  return [...tags];
+  const real = [...tags].filter((t) => t !== 'No equipment' && t !== 'Towel (optional)');
+  if (real.length) return real;
+  return tags.has('Towel (optional)') ? ['No equipment', 'Towel (optional)'] : ['No equipment'];
 }
 
 export function durationBucket(seconds) {

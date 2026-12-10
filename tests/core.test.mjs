@@ -399,3 +399,9 @@ test('store survives corrupt or unavailable storage', () => {
   store.setFavorite('s:starter-12', true);
   assert.equal(store.persistent, false);
 });
+
+test('equipment: no-equipment routines say so instead of an empty list', () => {
+  assert.deepEqual(M.routineEquipment(M.getStarter('starter-hip-knee-daily')), ['No equipment', 'Towel (optional)']);
+  assert.deepEqual(M.routineEquipment(M.getStarter('starter-12')), ['Kettlebell']);
+  assert.ok(M.routineEquipment(M.getStarter('starter-seated')).includes('Chair'));
+});

@@ -5,7 +5,7 @@ import { sanitizeSvg, muscleMapSvg, mountPoseDemo, visualKind } from './svg.js';
 import { sound, wakeLock } from './platform.js';
 import { html, raw, icon, toast, announce } from './ui.js';
 
-const VERSION = '20.1.1';
+const VERSION = '20.1.2';
 const store = createStore();
 const view = document.getElementById('view');
 const navEl = document.getElementById('nav');
@@ -268,7 +268,8 @@ function resumeBanner() {
 function quickRow() {
   const favs = store.favorites();
   const recents = store.recents().map((x) => x.ref);
-  const refs = [...new Set([...favs, ...recents])].filter((ref) => routineByRef(ref)).slice(0, 8);
+  const hero = st.filters.duration || st.filters.equipment || st.filters.focus ? null : refOf(todayPick().r);
+  const refs = [...new Set([...favs, ...recents])].filter((ref) => ref !== hero && routineByRef(ref)).slice(0, 8);
   if (!refs.length) return '';
   return html`<section class="quick" aria-labelledby="quick-h">
     <h2 id="quick-h" class="h-small">Jump back in</h2>
