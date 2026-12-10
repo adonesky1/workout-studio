@@ -1,6 +1,6 @@
 // Offline app shell. Cache-first for our own files; everything else
 // (YouTube embeds and thumbnails) goes straight to the network.
-const VERSION = 'ws-v20.1.2';
+const VERSION = 'ws-v20.1.3';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/model.js', './js/engine.js', './js/store.js', './js/svg.js', './js/ui.js', './js/platform.js', './js/catalog-data.js',
@@ -8,7 +8,8 @@ const SHELL = [
 ];
 
 self.addEventListener('install', (e) => {
-  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
+  // cache: 'reload' skips the HTTP cache so a new version never stores stale files.
+  e.waitUntil(caches.open(VERSION).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', (e) => {

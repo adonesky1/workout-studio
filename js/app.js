@@ -5,7 +5,7 @@ import { sanitizeSvg, muscleMapSvg, mountPoseDemo, visualKind } from './svg.js';
 import { sound, wakeLock } from './platform.js';
 import { html, raw, icon, toast, announce } from './ui.js';
 
-const VERSION = '20.1.2';
+const VERSION = '20.1.3';
 const store = createStore();
 const view = document.getElementById('view');
 const navEl = document.getElementById('nav');
