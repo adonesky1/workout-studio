@@ -1,0 +1,2469 @@
+{
+ "schema_version": 2,
+ "collection": "Workout Studio",
+ "sources": [
+  {
+   "id": "g4b8tg8mUM8",
+   "name": "Original · Four-move complex",
+   "protocol": "10 rows → 10 cleans → 10 goblet squats → 10 push-ups. Rest about 2 minutes. Weight and total rounds unspecified.",
+   "timer": 120,
+   "timerlabel": "Rest between rounds · source: about 2 minutes"
+  },
+  {
+   "id": "-BYz7510UPk",
+   "name": "Joe Rogan · Kettlebell session",
+   "protocol": "Warm-up: 20 bodyweight squats, 20 push-ups, repeated twice. Main lifts: 3 sets of 10 per arm each. Speaker mentions using up to 70 lb; this is his load, not a suggested starting weight. Rope finisher details unspecified.",
+   "timer": null
+  },
+  {
+   "id": "v1WLIbeQGz0",
+   "name": "Five moves · 50 reps",
+   "protocol": "Creator says 50 reps of each movement daily. Per-side allocation, sets, rest and weight unspecified. This records the source claim; it is not a personalized daily training prescription. Several variants require visual confirmation.",
+   "timer": null
+  },
+  {
+   "id": "UgOJIFS6Dgk",
+   "name": "20-minute · Full-body AMRAP",
+   "protocol": "20 minutes, as many controlled rounds as possible: 10 squat rotations to uppercuts → 15 swings → 15 goblet squats → 20 cleans to halos → lunges to press-outs (rep count absent from speech). Per-side interpretation not specified.",
+   "timer": 1200,
+   "timerlabel": "Workout duration · source: 20-minute AMRAP"
+  },
+  {
+   "id": "-U2POdFaDdM",
+   "name": "Six moves · Full-body flow",
+   "protocol": "Snatch → push-up → offset squat → pull-up → clean and press → halo. Title says 20 minutes, but spoken instructions omit sets, reps, rest and interval structure. Referenced caption protocol was not available in the retrieved description. Pull-ups require a bar.",
+   "timer": 1200,
+   "timerlabel": "Workout duration · title only; interval structure unknown"
+  },
+  {
+   "id": "MJPGkNqAXzg",
+   "name": "Kettlebell deadlift · NASM",
+   "protocol": "Technique demonstration.",
+   "timer": null
+  },
+  {
+   "id": "r4FYVpGdVyk",
+   "name": "Suitcase carry · Physical Therapy First",
+   "protocol": "Technique demonstration.",
+   "timer": null
+  },
+  {
+   "id": "aACUHaCSMzs",
+   "name": "Dead bug · Revival Performance Physical Therapy",
+   "protocol": "Technique demonstration.",
+   "timer": null
+  },
+  {
+   "id": "jSSx2LC5d9U",
+   "name": "Brett Lundeen · Core 4 with a bell",
+   "protocol": "English automatic captions identify overhead marches at 0:17, high-plank pull-throughs at 0:21, and halos at 0:46. The first power movement at 0:11 is unnamed and awaits visual review. Reps, sets, rest and weight are not stated in the captions. Frames have not been verified.",
+   "timer": null
+  },
+  {
+   "id": "ijqLOO-y8mw",
+   "name": "Deee · 6 Kettlebell Moves For Strong ABS",
+   "protocol": "Needs visual review. Video saved as a source; exercise cards have not been extracted. The description mentions six core exercises, but captions contain music lyrics only and playback was blocked during review. No exercise names, timestamps or prescriptions have been inferred.",
+   "timer": null
+  },
+  {
+   "id": "seated-guide-0",
+   "name": "Newcastle Hospitals · Seated shoulder rolls",
+   "url": "https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/1-minute-body-check/",
+   "type": "article",
+   "protocol": "Written illustrated guidance. This app’s seated circuit and doses are an adapted starting template, not a knee rehabilitation prescription.",
+   "timer": null
+  },
+  {
+   "id": "seated-guide-1",
+   "name": "University Hospitals Sussex · Seated arms",
+   "url": "https://www.uhsussex.nhs.uk/resources/chair-exercises-with-seated-arm-exercises/",
+   "type": "article",
+   "protocol": "Written illustrated guidance. This app’s seated circuit and doses are an adapted starting template, not a knee rehabilitation prescription.",
+   "timer": null
+  },
+  {
+   "id": "seated-guide-2",
+   "name": "NHS · Sitting exercises",
+   "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+   "type": "article",
+   "protocol": "Written illustrated guidance. This app’s seated circuit and doses are an adapted starting template, not a knee rehabilitation prescription.",
+   "timer": null
+  },
+  {
+   "id": "seated-strength-guide-0",
+   "name": "Harvard Health · Kettlebell halos",
+   "url": "https://www.harvardhealth.org/exercise-and-fitness/coming-full-circle",
+   "type": "article",
+   "protocol": "Technique reference. Routine doses and kettlebell adaptations are assistant-designed; not a knee rehabilitation prescription.",
+   "timer": null
+  },
+  {
+   "id": "seated-strength-guide-1",
+   "name": "NHS · Weighted seated curls",
+   "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+   "type": "article",
+   "protocol": "Technique reference. Routine doses and kettlebell adaptations are assistant-designed; not a knee rehabilitation prescription.",
+   "timer": null
+  },
+  {
+   "id": "seated-strength-guide-2",
+   "name": "ACE · Supported seated overhead press",
+   "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/",
+   "type": "article",
+   "protocol": "Technique reference. Routine doses and kettlebell adaptations are assistant-designed; not a knee rehabilitation prescription.",
+   "timer": null
+  },
+  {
+   "id": "sTMmmkAMWB8",
+   "name": "Farmer’s carry · Shared clip",
+   "timer": null,
+   "protocol": "Shared video. Playback, exercise timestamps and any prescribed duration or sets have not been verified."
+  },
+  {
+   "id": "hip-knee-guide",
+   "name": "Hip & knee mobility · gentle PT supplement",
+   "protocol": "Daily easy mobility; optional strength on three nonconsecutive days if PT clears it. Do not force knee flexion or rotation. Stop for sharp pain, swelling or limping.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "timer": 0,
+   "type": "article"
+  },
+  {
+   "id": "Mj3CVsMTmsg",
+   "name": "Erik Edwards · Kettlebell conditioning challenge",
+   "protocol": "Needs visual review. The description lists one kettlebell, five exercises, five minutes without rest, and an optional second round. The title says six minutes. Exercise order and interval timing are unverified.",
+   "timer": null
+  },
+  {
+   "id": "-Q__rFfECfA",
+   "name": "YouTube · 30-minute full-body kettlebell EMOM",
+   "protocol": "One kettlebell. Start each set at the top of a minute and rest for the time left. Swings → goblet squats → curl to press → close-grip push-ups → full rest minute. Repeat six times. Exercise descriptions and timestamps use English automatic captions.",
+   "timer": 1800,
+   "timerlabel": "Full session · 30 minutes"
+  },
+  {
+   "id": "morning-mobility-x",
+   "type": "external-video",
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "name": "Muscle Forge · Morning mobility",
+   "timer": null,
+   "protocol": "15 moves in the order shown on screen. Reps and hold durations follow the clip. The app’s transitions and estimated rep pacing are editable."
+  }
+ ],
+ "exercises": [
+  {
+   "id": "WS-001",
+   "name": "Two-hand kettlebell row",
+   "time": 7,
+   "reps": 10,
+   "primary": [
+    "Latissimus dorsi (lats)",
+    "Rhomboids",
+    "Middle trapezius"
+   ],
+   "secondary": [
+    "Biceps",
+    "Rear deltoids"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors",
+    "Glutes and hamstrings"
+   ],
+   "pattern": "Pull / hip-hinge hold",
+   "description": "Hinge at the hips with a braced trunk. Pull the bell toward your waist, then lower it under control without rounding or rocking your back.",
+   "cue": "Elbows back · controlled lowering",
+   "source": 0,
+   "dose": "10 reps",
+   "equipment": "Kettlebell",
+   "visual": "<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Simplified movement schematic: Two-hand kettlebell row\"><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0 0L6 3L0 6\" fill=\"none\" stroke=\"#ca6b42\"/></marker></defs><g transform=\"translate(12,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"96\" cy=\"28\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"81,53 38,76 61,108 42,144\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"38,76 87,103 91,144\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"81,53 84,91 88,119\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"82\" y=\"117\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"88\" cy=\"132\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Lower</text></g><g transform=\"translate(192,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"96\" cy=\"28\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"81,53 38,76 61,108 42,144\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"38,76 87,103 91,144\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"81,53 55,55 62,78\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"56\" y=\"76\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"62\" cy=\"91\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Row toward waist</text></g><path d=\"M148 75H177\" stroke=\"#ca6b42\" stroke-width=\"2\" marker-end=\"url(#a)\"/></svg>",
+   "regions": [
+    "back"
+   ],
+   "note": "",
+   "url": "https://www.youtube.com/watch?v=g4b8tg8mUM8&t=7s"
+  },
+  {
+   "id": "WS-002",
+   "name": "Kettlebell clean to chest",
+   "time": 17,
+   "reps": 10,
+   "primary": [
+    "Gluteus maximus",
+    "Hamstrings"
+   ],
+   "secondary": [
+    "Quadriceps",
+    "Upper trapezius",
+    "Forearms / grip"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors",
+    "Shoulder stabilizers"
+   ],
+   "pattern": "Explosive hip hinge",
+   "description": "Drive through the hips to bring the bell close to the chest; receive it under control. The narration describes continuous reps without setting the bell down between them.",
+   "cue": "Hip drive · keep the bell close",
+   "note": "Exact hand position and clean variation need visual confirmation. Muscle targets assume a hip-driven clean.",
+   "source": 0,
+   "dose": "10 reps",
+   "equipment": "Kettlebell",
+   "visual": "<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Simplified movement schematic: Kettlebell clean to chest\"><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0 0L6 3L0 6\" fill=\"none\" stroke=\"#ca6b42\"/></marker></defs><g transform=\"translate(12,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"94\" cy=\"25\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"79,51 40,77 62,109 43,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"40,77 87,107 94,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"79,51 83,88 78,113\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"72\" y=\"111\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"126\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Hinge</text></g><g transform=\"translate(192,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"68\" cy=\"14\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"68,40 68,88 50,115 43,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"68,88 86,115 94,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"68,40 94,62 76,53\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"70\" y=\"51\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"76\" cy=\"66\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Receive at chest</text></g><path d=\"M148 75H177\" stroke=\"#ca6b42\" stroke-width=\"2\" marker-end=\"url(#a)\"/></svg>",
+   "regions": [
+    "legs"
+   ],
+   "url": "https://www.youtube.com/watch?v=g4b8tg8mUM8&t=17s"
+  },
+  {
+   "id": "WS-003",
+   "name": "Goblet squat",
+   "time": 36,
+   "reps": 10,
+   "primary": [
+    "Quadriceps",
+    "Gluteus maximus"
+   ],
+   "secondary": [
+    "Adductors (inner thighs)"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors",
+    "Upper back"
+   ],
+   "pattern": "Squat",
+   "description": "Hold the bell at your chest. Sit down between your hips with feet planted, then stand. Use a depth you can control while maintaining your balance and trunk position.",
+   "cue": "Bell at chest · knees follow toes",
+   "source": 0,
+   "dose": "10 reps",
+   "equipment": "Kettlebell",
+   "visual": "<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Simplified movement schematic: Goblet squat\"><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0 0L6 3L0 6\" fill=\"none\" stroke=\"#ca6b42\"/></marker></defs><g transform=\"translate(12,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"68\" cy=\"14\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"68,40 68,88 50,115 43,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"68,88 86,115 94,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"68,40 93,62 77,53\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"71\" y=\"51\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"77\" cy=\"66\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Stand</text></g><g transform=\"translate(192,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"68\" cy=\"51\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"68,77 59,110 27,112 43,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"59,110 99,112 94,145\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"68,77 94,98 78,88\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"72\" y=\"86\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"78\" cy=\"101\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Controlled squat</text></g><path d=\"M148 75H177\" stroke=\"#ca6b42\" stroke-width=\"2\" marker-end=\"url(#a)\"/></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "",
+   "url": "https://www.youtube.com/watch?v=g4b8tg8mUM8&t=36s"
+  },
+  {
+   "id": "WS-004",
+   "name": "Narrow-grip kettlebell push-up",
+   "time": 67,
+   "reps": 10,
+   "primary": [
+    "Pectoralis major (chest)",
+    "Triceps"
+   ],
+   "secondary": [
+    "Anterior deltoids"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Glutes",
+    "Serratus anterior"
+   ],
+   "pattern": "Horizontal push",
+   "description": "The narration calls for push-ups using the kettlebell handle. Keep your body in a straight line, lower with control, then extend your elbows. Use only a secure, stable setup.",
+   "cue": "Rigid plank · controlled lowering",
+   "note": "Alternative: hands on the floor or a stable raised surface if the bell can tip. The exact handle setup has not been visually verified.",
+   "source": 0,
+   "dose": "10 reps",
+   "equipment": "Kettlebell",
+   "visual": "<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Simplified movement schematic: Narrow-grip kettlebell push-up\"><defs><marker id=\"a\" markerWidth=\"7\" markerHeight=\"7\" refX=\"5\" refY=\"3\" orient=\"auto\"><path d=\"M0 0L6 3L0 6\" fill=\"none\" stroke=\"#ca6b42\"/></marker></defs><g transform=\"translate(12,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"107\" cy=\"55\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"91,70 52,97 29,111 9,124\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"52,97 29,111 9,124\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"91,70 92,93 94,118\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"88\" y=\"118\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"94\" cy=\"133\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Top</text></g><g transform=\"translate(192,0)\"><path d=\"M0 150H130\" stroke=\"#d5dbd4\"/><circle cx=\"108\" cy=\"89\" r=\"12\" fill=\"#d6e6de\" stroke=\"#245c4a\" stroke-width=\"4\"/><polyline points=\"90,94 51,109 29,116 9,124\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"51,109 29,116 9,124\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"90,94 69,106 94,118\" fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"88\" y=\"118\" width=\"12\" height=\"11\" rx=\"3\" fill=\"none\" stroke=\"#ca6b42\" stroke-width=\"3\"/><circle cx=\"94\" cy=\"133\" r=\"11\" fill=\"#ca6b42\"/><text x=\"65\" y=\"177\" text-anchor=\"middle\" font-size=\"12\" fill=\"#59695f\">Lower</text></g><path d=\"M148 75H177\" stroke=\"#ca6b42\" stroke-width=\"2\" marker-end=\"url(#a)\"/></svg>",
+   "regions": [
+    "chest",
+    "arms"
+   ],
+   "url": "https://www.youtube.com/watch?v=g4b8tg8mUM8&t=67s"
+  },
+  {
+   "id": "WS-005",
+   "name": "Bodyweight squat",
+   "time": 4,
+   "source": 1,
+   "dose": "20 reps × 2 warm-up bouts",
+   "primary": [
+    "Quadriceps",
+    "Glutes"
+   ],
+   "secondary": [
+    "Adductors"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors"
+   ],
+   "description": "Bend at hips and knees, keep feet planted, and stand under control. Alternate each 20-rep bout with 20 push-ups.",
+   "regions": [
+    "legs"
+   ],
+   "equipment": "Bodyweight",
+   "note": "",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-BYz7510UPk&t=4s"
+  },
+  {
+   "id": "WS-006",
+   "name": "Push-up · warm-up",
+   "time": 5,
+   "source": 1,
+   "dose": "20 reps × 2 warm-up bouts",
+   "primary": [
+    "Chest",
+    "Triceps"
+   ],
+   "secondary": [
+    "Anterior deltoids"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Glutes",
+    "Serratus anterior"
+   ],
+   "description": "Maintain a straight body line, lower your chest with control, and push back up. Alternate with the squat bouts.",
+   "regions": [
+    "chest",
+    "arms"
+   ],
+   "equipment": "Bodyweight",
+   "note": "",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#cd754d\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-BYz7510UPk&t=5s"
+  },
+  {
+   "id": "WS-007",
+   "name": "Single-arm kettlebell swing",
+   "time": 13,
+   "source": 1,
+   "dose": "3 sets × 10 per arm",
+   "primary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "secondary": [
+    "Adductors",
+    "Forearms / grip"
+   ],
+   "stabilizers": [
+    "Obliques",
+    "Abdominals",
+    "Spinal erectors"
+   ],
+   "description": "Hinge back, then extend the hips to propel the bell. Keep the shoulder controlled and resist twisting.",
+   "regions": [
+    "legs",
+    "core"
+   ],
+   "equipment": "Kettlebell",
+   "note": "",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-BYz7510UPk&t=13s"
+  },
+  {
+   "id": "WS-008",
+   "name": "Single-arm kettlebell press",
+   "time": 17,
+   "source": 1,
+   "dose": "3 sets × 10 per arm",
+   "primary": [
+    "Deltoids",
+    "Triceps"
+   ],
+   "secondary": [
+    "Upper chest",
+    "Serratus anterior"
+   ],
+   "stabilizers": [
+    "Rotator cuff",
+    "Abdominals",
+    "Obliques"
+   ],
+   "description": "From a supported rack position, press overhead without leaning back; return under control.",
+   "regions": [
+    "shoulders",
+    "arms"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Assumes an overhead press; exact press variation is not specified in the narration.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-BYz7510UPk&t=17s"
+  },
+  {
+   "id": "WS-009",
+   "name": "Kettlebell windmill",
+   "time": 23,
+   "source": 1,
+   "dose": "3 sets × 10 per arm",
+   "primary": [
+    "Obliques",
+    "Glutes (loaded hip)"
+   ],
+   "secondary": [
+    "Hamstrings"
+   ],
+   "stabilizers": [
+    "Rotator cuff",
+    "Scapular stabilizers",
+    "Spinal erectors"
+   ],
+   "description": "With the bell stabilized overhead, hinge sideways through the hip and return. Use only a range that preserves shoulder and trunk control.",
+   "regions": [
+    "core",
+    "legs"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Muscles and description assume a standard overhead windmill; grip and stance not visually verified.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-BYz7510UPk&t=23s"
+  },
+  {
+   "id": "WS-010",
+   "name": "Renegade row",
+   "time": 27,
+   "source": 1,
+   "dose": "3 sets × 10 per arm",
+   "primary": [
+    "Lats",
+    "Rhomboids",
+    "Middle traps"
+   ],
+   "secondary": [
+    "Biceps",
+    "Rear deltoids"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Obliques",
+    "Glutes",
+    "Supporting shoulder"
+   ],
+   "description": "From a stable plank, row one weight toward your waist while resisting torso rotation. Lower under control.",
+   "regions": [
+    "back",
+    "core"
+   ],
+   "equipment": "Stable kettlebell setup / floor support",
+   "note": "Number of bells and exact support setup are not stated; ensure supports cannot tip.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-BYz7510UPk&t=27s"
+  },
+  {
+   "id": "WS-011",
+   "name": "Rope finisher · unresolved",
+   "time": 32,
+   "source": 1,
+   "dose": "Not specified",
+   "primary": [],
+   "secondary": [],
+   "stabilizers": [],
+   "description": "The speaker mentions a rope finisher but does not identify the movement. Open the source before selecting a rope exercise. Do not assume jump rope or battle ropes.",
+   "regions": [],
+   "equipment": "Rope type unknown",
+   "note": "Muscle targets, duration and technique cannot be assigned reliably until the exercise is identified.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-BYz7510UPk&t=32s"
+  },
+  {
+   "id": "WS-012",
+   "name": "Horizontal kettlebell press · variant unclear",
+   "time": 0,
+   "source": 2,
+   "dose": "50 daily (source claim)",
+   "primary": [
+    "Not confirmed"
+   ],
+   "secondary": [
+    "Not confirmed"
+   ],
+   "stabilizers": [
+    "Not confirmed"
+   ],
+   "description": "The narration names a horizontal press but does not establish body position or grip. A floor press and a standing press-out load muscles differently; confirm the demonstration before using this card.",
+   "regions": [
+    "chest",
+    "shoulders"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Highlighted regions are possibilities, not confirmed primary muscles. No technique or precise target assignment until variant is verified.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#cd754d\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=v1WLIbeQGz0&t=0s"
+  },
+  {
+   "id": "WS-013",
+   "name": "Horizontal kettlebell rotation · variant unclear",
+   "time": 5,
+   "source": 2,
+   "dose": "50 daily (source claim)",
+   "primary": [
+    "Obliques (provisional)"
+   ],
+   "secondary": [
+    "Shoulders (provisional)"
+   ],
+   "stabilizers": [
+    "Abdominals (provisional)"
+   ],
+   "description": "Rotational exercise named in the narration. Bell path, stance, and whether the movement rotates or resists rotation are unverified.",
+   "regions": [
+    "core"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Provisional muscle targets only. Do not infer a twisting technique from the name.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=v1WLIbeQGz0&t=5s"
+  },
+  {
+   "id": "WS-014",
+   "name": "Kettlebell side swing · variant unclear",
+   "time": 10,
+   "source": 2,
+   "dose": "50 daily (source claim)",
+   "primary": [
+    "Not confirmed"
+   ],
+   "secondary": [
+    "Not confirmed"
+   ],
+   "stabilizers": [
+    "Obliques (provisional)"
+   ],
+   "description": "The creator names side swings. Exact swing plane and hip action require visual confirmation before adding detailed technique.",
+   "regions": [
+    "core"
+   ],
+   "equipment": "Kettlebell",
+   "note": "The creator associates this with obliques; primary movers depend on the actual variant.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=v1WLIbeQGz0&t=10s"
+  },
+  {
+   "id": "WS-015",
+   "name": "Kettlebell halo",
+   "time": 16,
+   "source": 2,
+   "dose": "50 daily (source claim)",
+   "primary": [
+    "Deltoids",
+    "Triceps"
+   ],
+   "secondary": [
+    "Upper trapezius"
+   ],
+   "stabilizers": [
+    "Rotator cuff",
+    "Scapular stabilizers",
+    "Abdominals"
+   ],
+   "description": "Guide the bell slowly around the head, keeping the trunk steady. Alternate directions with controlled range.",
+   "regions": [
+    "shoulders",
+    "arms"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Direction split is unspecified. Halo loading varies through the circle; this is primarily a shoulder control / mobility movement.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=v1WLIbeQGz0&t=16s"
+  },
+  {
+   "id": "WS-016",
+   "name": "Kettlebell shoulder press",
+   "time": 21,
+   "source": 2,
+   "dose": "50 daily (source claim)",
+   "primary": [
+    "Deltoids",
+    "Triceps"
+   ],
+   "secondary": [
+    "Upper chest",
+    "Serratus anterior"
+   ],
+   "stabilizers": [
+    "Rotator cuff",
+    "Abdominals"
+   ],
+   "description": "Press from shoulder height to overhead with a stable trunk, then lower under control.",
+   "regions": [
+    "shoulders",
+    "arms"
+   ],
+   "equipment": "Kettlebell",
+   "note": "One- versus two-arm setup and per-side allocation are not specified.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=v1WLIbeQGz0&t=21s"
+  },
+  {
+   "id": "WS-017",
+   "name": "Squat rotation to uppercut",
+   "time": 6,
+   "source": 3,
+   "dose": "10 reps; side split unspecified",
+   "primary": [
+    "Quadriceps",
+    "Glutes",
+    "Obliques"
+   ],
+   "secondary": [
+    "Deltoids"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors"
+   ],
+   "description": "Rise from the squat into a controlled rotation and uppercut motion. Let the pivoting foot turn with the hips rather than forcing rotation through a planted knee.",
+   "regions": [
+    "legs",
+    "core"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Exact grip and how alternating sides are counted require visual confirmation.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=UgOJIFS6Dgk&t=6s"
+  },
+  {
+   "id": "WS-018",
+   "name": "Kettlebell swing",
+   "time": 21,
+   "source": 3,
+   "dose": "15 reps",
+   "primary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "secondary": [
+    "Adductors",
+    "Forearms / grip"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors",
+    "Lats"
+   ],
+   "description": "Hinge, then extend the hips to let the bell swing forward. Stand tall at the top without leaning back or lifting with the arms.",
+   "regions": [
+    "legs"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Narration does not specify one- versus two-hand grip.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=UgOJIFS6Dgk&t=21s"
+  },
+  {
+   "id": "WS-019",
+   "name": "Goblet squat · AMRAP",
+   "time": 36,
+   "source": 3,
+   "dose": "15 reps",
+   "primary": [
+    "Quadriceps",
+    "Glutes"
+   ],
+   "secondary": [
+    "Adductors"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors",
+    "Upper back"
+   ],
+   "description": "Keep the bell close to the chest, heels grounded and torso controlled. Lower smoothly, then stand.",
+   "regions": [
+    "legs"
+   ],
+   "equipment": "Kettlebell",
+   "note": "",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=UgOJIFS6Dgk&t=36s"
+  },
+  {
+   "id": "WS-020",
+   "name": "Kettlebell clean to halo",
+   "time": 50,
+   "source": 3,
+   "dose": "20 reps; counting convention unclear",
+   "primary": [
+    "Glutes",
+    "Hamstrings",
+    "Deltoids"
+   ],
+   "secondary": [
+    "Triceps",
+    "Upper trapezius"
+   ],
+   "stabilizers": [
+    "Rotator cuff",
+    "Abdominals",
+    "Spinal erectors"
+   ],
+   "description": "Clean the bell to the chest, then guide it around the head. Keep the head still and reverse halo direction on the next rep.",
+   "regions": [
+    "legs",
+    "shoulders"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Caption phrase “hold by the forearms” appears erroneous; do not use it as a grip instruction. Exact grip needs visual confirmation.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=UgOJIFS6Dgk&t=50s"
+  },
+  {
+   "id": "WS-021",
+   "name": "Forward lunge to press-out",
+   "time": 72,
+   "source": 3,
+   "dose": "Rep count not stated",
+   "primary": [
+    "Quadriceps",
+    "Glutes",
+    "Anterior deltoids"
+   ],
+   "secondary": [
+    "Triceps",
+    "Adductors"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Obliques",
+    "Scapular stabilizers"
+   ],
+   "description": "Step into a controlled forward lunge. Press the bell forward from the chest, bring it back, and return to standing. Alternate legs.",
+   "regions": [
+    "legs",
+    "shoulders"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Use controlled depth; contacting the floor with the back knee is not required. Standing press-outs primarily challenge shoulders and trunk, not the same loading as a chest press.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=UgOJIFS6Dgk&t=72s"
+  },
+  {
+   "id": "WS-022",
+   "name": "Kettlebell snatch",
+   "time": 7,
+   "source": 4,
+   "dose": "Not specified",
+   "primary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "secondary": [
+    "Deltoids",
+    "Upper trapezius",
+    "Forearms / grip"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Rotator cuff",
+    "Scapular stabilizers"
+   ],
+   "description": "Use hip drive to guide the bell into a controlled overhead position, with the bell close and a smooth hand insertion.",
+   "regions": [
+    "legs",
+    "shoulders"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Advanced ballistic skill; this short description is not a substitute for learning the catch and return.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-U2POdFaDdM&t=7s"
+  },
+  {
+   "id": "WS-023",
+   "name": "Push-up",
+   "time": 14,
+   "source": 4,
+   "dose": "Not specified",
+   "primary": [
+    "Chest",
+    "Triceps"
+   ],
+   "secondary": [
+    "Anterior deltoids"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Glutes",
+    "Serratus anterior"
+   ],
+   "description": "Lower your chest with control while maintaining a straight body line, then press up.",
+   "regions": [
+    "chest",
+    "arms"
+   ],
+   "equipment": "Bodyweight",
+   "note": "",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#cd754d\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-U2POdFaDdM&t=14s"
+  },
+  {
+   "id": "WS-024",
+   "name": "Offset kettlebell squat",
+   "time": 22,
+   "source": 4,
+   "dose": "Not specified",
+   "primary": [
+    "Quadriceps",
+    "Glutes"
+   ],
+   "secondary": [
+    "Adductors"
+   ],
+   "stabilizers": [
+    "Obliques",
+    "Abdominals",
+    "Upper back"
+   ],
+   "description": "Hold the bell to one side in a supported position. Squat while resisting leaning or rotation, then stand.",
+   "regions": [
+    "legs",
+    "core"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Exact rack position is not verified; side allocation is unspecified.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#dce4dc\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-U2POdFaDdM&t=22s"
+  },
+  {
+   "id": "WS-025",
+   "name": "Pull-up",
+   "time": 28,
+   "source": 4,
+   "dose": "Not specified",
+   "primary": [
+    "Lats",
+    "Biceps"
+   ],
+   "secondary": [
+    "Brachialis",
+    "Rhomboids",
+    "Lower trapezius"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Forearms / grip",
+    "Rotator cuff"
+   ],
+   "description": "From a secure bar, pull the body upward without swinging, then lower under control through your available range.",
+   "regions": [
+    "back",
+    "arms"
+   ],
+   "equipment": "Secure pull-up bar",
+   "note": "",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#dce4dc\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#cd754d\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-U2POdFaDdM&t=28s"
+  },
+  {
+   "id": "WS-026",
+   "name": "Kettlebell clean and press",
+   "time": 35,
+   "source": 4,
+   "dose": "Not specified",
+   "primary": [
+    "Glutes",
+    "Hamstrings",
+    "Deltoids",
+    "Triceps"
+   ],
+   "secondary": [
+    "Upper trapezius",
+    "Forearms / grip"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Obliques",
+    "Rotator cuff"
+   ],
+   "description": "Clean to a stable rack, then press overhead with a braced trunk. Return to the rack before the next repetition.",
+   "regions": [
+    "legs",
+    "shoulders",
+    "arms"
+   ],
+   "equipment": "Kettlebell",
+   "note": "Press style and per-side counting are unspecified.",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#cd754d\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-U2POdFaDdM&t=35s"
+  },
+  {
+   "id": "WS-027",
+   "name": "Kettlebell halo · flow",
+   "time": 40,
+   "source": 4,
+   "dose": "Not specified",
+   "primary": [
+    "Deltoids",
+    "Triceps"
+   ],
+   "secondary": [
+    "Upper trapezius"
+   ],
+   "stabilizers": [
+    "Rotator cuff",
+    "Scapular stabilizers",
+    "Abdominals"
+   ],
+   "description": "Circle the bell slowly around the head while keeping the torso and head still. Work within a controlled range.",
+   "regions": [
+    "shoulders",
+    "arms"
+   ],
+   "equipment": "Kettlebell",
+   "note": "",
+   "visual": "<svg viewBox=\"0 0 300 165\" role=\"img\" aria-label=\"Schematic muscle regions, not an anatomical diagram\"><g transform=\"translate(40,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L65 80H25Z\" fill=\"#dce4dc\"/><path d=\"M25 83H65L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g><g transform=\"translate(170,0)\"><circle cx=\"45\" cy=\"18\" r=\"13\" fill=\"#dce4dc\"/><rect x=\"15\" y=\"36\" width=\"60\" height=\"18\" rx=\"8\" fill=\"#cd754d\"/><path d=\"M21 53H69L62 107H28Z\" fill=\"#dce4dc\"/><path d=\"M12 55L5 102M78 55L85 102\" stroke=\"#cd754d\" stroke-width=\"14\" stroke-linecap=\"round\"/><path d=\"M34 115L28 149M56 115L62 149\" stroke=\"#dce4dc\" stroke-width=\"20\" stroke-linecap=\"round\"/></g></svg>",
+   "url": "https://www.youtube.com/watch?v=-U2POdFaDdM&t=40s"
+  },
+  {
+   "id": "WS-028",
+   "name": "Kettlebell deadlift",
+   "time": 0,
+   "source": 5,
+   "primary": [
+    "Glutes",
+    "Hamstrings",
+    "Quadriceps"
+   ],
+   "secondary": [
+    "Adductors"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Forearms"
+   ],
+   "equipment": "One kettlebell",
+   "dose": "Suggested starter dose: 8 reps",
+   "description": "Set the bell between your feet. Bend at the hips and knees to grip it with both hands, then stand tall. Lower under control and reset each rep.",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=MJPGkNqAXzg&t=0s",
+   "new": true
+  },
+  {
+   "id": "WS-029",
+   "name": "Suitcase carry",
+   "time": 0,
+   "source": 6,
+   "primary": [
+    "Obliques",
+    "Forearms"
+   ],
+   "secondary": [
+    "Glutes"
+   ],
+   "stabilizers": [
+    "Trunk",
+    "Shoulder"
+   ],
+   "equipment": "One kettlebell",
+   "dose": "Suggested starter dose: 30 sec per side",
+   "description": "Hold the bell at your side. Walk with short, steady steps and keep your shoulders level. Set the bell down before changing hands.",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=r4FYVpGdVyk&t=0s",
+   "new": true
+  },
+  {
+   "id": "WS-030",
+   "name": "Dead bug",
+   "time": 0,
+   "source": 7,
+   "primary": [
+    "Abdominals"
+   ],
+   "secondary": [],
+   "stabilizers": [
+    "Trunk"
+   ],
+   "equipment": "Bodyweight",
+   "dose": "Suggested starter dose: 6 reps per side",
+   "description": "Lie on your back with arms up and knees bent over hips. Slowly lower the opposite arm and leg while keeping your trunk steady. Return and alternate sides.",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=aACUHaCSMzs&t=0s",
+   "new": true
+  },
+  {
+   "id": "WS-031",
+   "name": "Overhead kettlebell march",
+   "time": 17,
+   "source": 8,
+   "primary": [
+    "Abdominals",
+    "Obliques"
+   ],
+   "secondary": [
+    "Deltoids"
+   ],
+   "stabilizers": [
+    "Rotator cuff",
+    "Trunk"
+   ],
+   "description": "March while holding the kettlebell overhead. The creator describes this as a core-strength and shoulder-stability movement. The exact grip, arm configuration and side allocation require visual confirmation.",
+   "cue": "Core control · overhead stability",
+   "equipment": "One kettlebell",
+   "dose": "Reps, sets, rest and weight not specified",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=jSSx2LC5d9U&t=17s",
+   "note": "Identified from automatic captions, not inspected video frames. Muscle labels are editorial interpretations. Any target you enter in the routine builder is your plan, not the source prescription."
+  },
+  {
+   "id": "WS-032",
+   "name": "High-plank kettlebell pull-through",
+   "time": 21,
+   "source": 8,
+   "primary": [
+    "Abdominals",
+    "Obliques"
+   ],
+   "secondary": [
+    "Deltoids"
+   ],
+   "stabilizers": [
+    "Shoulder stabilizers",
+    "Glutes"
+   ],
+   "description": "From a high plank, position your feet wider than shoulder width and your hands beneath your shoulders. Pull the weight across the mat while keeping your hips from swaying or rotating.",
+   "cue": "Keep the hips still",
+   "equipment": "One kettlebell",
+   "dose": "Reps, sets, rest and weight not specified",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=jSSx2LC5d9U&t=21s",
+   "note": "Identified from automatic captions, not inspected video frames. Muscle labels are editorial interpretations. Any target you enter in the routine builder is your plan, not the source prescription."
+  },
+  {
+   "id": "WS-033",
+   "name": "Kettlebell halo · Brett’s core sequence",
+   "time": 46,
+   "source": 8,
+   "primary": [
+    "Deltoids"
+   ],
+   "secondary": [
+    "Triceps"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Rotator cuff",
+    "Scapular stabilizers"
+   ],
+   "description": "The creator names a kettlebell halo and describes seated and kneeling options, then a standing twist alternative. The exact seated movement and path of the bell need visual confirmation. Watch the source before choosing a variation.",
+   "cue": "Controlled movement · verify the variation",
+   "equipment": "One kettlebell",
+   "dose": "Reps, sets, rest and weight not specified",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=jSSx2LC5d9U&t=46s",
+   "note": "Identified from automatic captions, not inspected video frames. Muscle labels are editorial interpretations. Any target you enter in the routine builder is your plan, not the source prescription."
+  },
+  {
+   "id": "WS-034",
+   "name": "Seated shoulder rolls",
+   "time": 0,
+   "source": 10,
+   "primary": [
+    "Trapezius"
+   ],
+   "secondary": [
+    "Shoulder girdle muscles"
+   ],
+   "stabilizers": [],
+   "description": "With your back supported, gently circle your shoulders three times forward, then three times backward. Keep your torso and legs still.",
+   "cue": "Small circles · relaxed legs",
+   "equipment": "Stable chair · no weights",
+   "dose": "6 rolls total",
+   "visual": "",
+   "url": "https://www.newcastle-hospitals.nhs.uk/services/newcastle-occupational-health-service/information-for-staff/physiotherapy/self-help-leaflets/1-minute-body-check/",
+   "note": "Use a stable chair with back support. Keep the affected leg comfortably supported; do not push through your feet. Start without weights. Stop if knee pain increases. Check suitability with your PT. Muscle labels are editorial interpretations.",
+   "new": true
+  },
+  {
+   "id": "WS-035",
+   "name": "Seated arm curls",
+   "time": 0,
+   "source": 11,
+   "primary": [
+    "Biceps",
+    "Brachialis"
+   ],
+   "secondary": [
+    "Forearm muscles"
+   ],
+   "stabilizers": [],
+   "description": "Rest your upper arms beside your body. Bend one elbow to bring your hand toward your shoulder, then lower slowly. Alternate arms without leaning or using leg drive. Begin empty-handed.",
+   "cue": "Empty hands · no leg drive",
+   "equipment": "Stable chair · no weights",
+   "dose": "8 reps total",
+   "visual": "",
+   "url": "https://www.uhsussex.nhs.uk/resources/chair-exercises-with-seated-arm-exercises/",
+   "note": "Use a stable chair with back support. Keep the affected leg comfortably supported; do not push through your feet. Start without weights. Stop if knee pain increases. Check suitability with your PT. Muscle labels are editorial interpretations.",
+   "new": true
+  },
+  {
+   "id": "WS-036",
+   "name": "Seated arm raises",
+   "time": 0,
+   "source": 11,
+   "primary": [
+    "Deltoids"
+   ],
+   "secondary": [
+    "Trapezius",
+    "Serratus anterior"
+   ],
+   "stabilizers": [],
+   "description": "With your back supported, lift one empty hand upward as far as comfortable, then lower. Alternate sides. Keep your ribs relaxed and avoid arching your back or bracing through your feet.",
+   "cue": "Comfortable reach · no back arch",
+   "equipment": "Stable chair · no weights",
+   "dose": "6 reps total",
+   "visual": "",
+   "url": "https://www.uhsussex.nhs.uk/resources/chair-exercises-with-seated-arm-exercises/",
+   "note": "Use a stable chair with back support. Keep the affected leg comfortably supported; do not push through your feet. Start without weights. Stop if knee pain increases. Check suitability with your PT. Muscle labels are editorial interpretations.",
+   "new": true
+  },
+  {
+   "id": "WS-037",
+   "name": "Seated chest opening",
+   "time": 0,
+   "source": 12,
+   "primary": [
+    "Pectoralis major (stretch)"
+   ],
+   "secondary": [
+    "Rhomboids",
+    "Middle trapezius"
+   ],
+   "stabilizers": [],
+   "description": "Sit comfortably upright. Let your arms open slightly to the sides and gently draw your shoulders back and down. Hold a mild chest stretch for 5 seconds, relax, and repeat three times. Do not lean forward or press through your legs.",
+   "cue": "Gentle stretch · breathe normally",
+   "equipment": "Stable chair · no weights",
+   "dose": "30 seconds: three gentle 5-second holds with relaxation",
+   "visual": "",
+   "url": "https://www.nhs.uk/live-well/exercise/sitting-exercises/",
+   "note": "Use a stable chair with back support. Keep the affected leg comfortably supported; do not push through your feet. Start without weights. Stop if knee pain increases. Check suitability with your PT. Muscle labels are editorial interpretations.",
+   "new": true
+  },
+  {
+   "id": "WS-038",
+   "name": "Seated kettlebell halo",
+   "time": 0,
+   "source": 13,
+   "primary": [
+    "Deltoids",
+    "Rotator cuff"
+   ],
+   "secondary": [
+    "Trapezius",
+    "Forearm grip"
+   ],
+   "stabilizers": [
+    "Trunk stabilizers"
+   ],
+   "description": "Sit upright on a stable seat with clearance around your shoulders. Hold a light kettlebell securely in both hands. Slowly circle it close around your head without touching it; keep your head and torso still. Return to the front after each circle. Complete four circles each direction. Start with a lighter object if your bell makes you lean or push through your feet.",
+   "cue": "Light bell · still torso · no leg drive",
+   "equipment": "One light kettlebell",
+   "dose": "8 circles total · 4 each direction",
+   "visual": "",
+   "url": "https://www.harvardhealth.org/exercise-and-fitness/coming-full-circle",
+   "note": "Harvard Health describes a seated halo variation. Keep this a light control exercise, not a heavy lift.",
+   "new": true
+  },
+  {
+   "id": "WS-039",
+   "name": "Supported seated weighted curl",
+   "time": 0,
+   "source": 14,
+   "primary": [
+    "Biceps",
+    "Brachialis"
+   ],
+   "secondary": [
+    "Forearm muscles"
+   ],
+   "stabilizers": [],
+   "description": "Sit with your back supported. Hold a manageable kettlebell or dumbbell in one hand, upper arm near your side and wrist straight. Curl smoothly, then lower slowly. Keep your torso quiet and do not brace the elbow against your knee. Complete the listed side before switching.",
+   "cue": "Supported back · quiet legs · slow lowering",
+   "equipment": "One kettlebell or dumbbell",
+   "dose": "8 reps per arm",
+   "visual": "",
+   "url": "https://www.nhs.uk/live-well/exercise/strength-exercises/",
+   "note": "The NHS describes weighted curls and permits sitting. A kettlebell and the single-arm set structure are adaptations; use a dumbbell if more comfortable.",
+   "new": true
+  },
+  {
+   "id": "WS-040",
+   "name": "Supported seated shoulder press",
+   "time": 0,
+   "source": 15,
+   "primary": [
+    "Deltoids",
+    "Triceps"
+   ],
+   "secondary": [
+    "Serratus anterior",
+    "Trapezius"
+   ],
+   "stabilizers": [
+    "Trunk stabilizers"
+   ],
+   "description": "Sit against a firm backrest. Start with a light dumbbell or kettlebell at shoulder height on the listed side, wrist straight and elbow slightly forward. Press smoothly overhead only as far as comfortable, then lower under control. Do not lean, arch, hold your breath, or push through your feet. Skip the press if you cannot stay stable with the affected leg relaxed.",
+   "cue": "Light load · back supported · no foot push",
+   "equipment": "One light kettlebell or dumbbell",
+   "dose": "6 reps per arm",
+   "visual": "",
+   "url": "https://www.acefitness.org/resources/everyone/exercise-library/45/seated-overhead-press/",
+   "note": "Adapted from ACE’s seated dumbbell press. ACE’s standard technique uses planted feet and torso bracing; the single-arm kettlebell variation is not a verified non-weight-bearing exercise. Only include it if your PT permits supported seated resistance work and you can keep the knee comfortable.",
+   "new": true
+  },
+  {
+   "id": "WS-041",
+   "name": "Farmer’s carry",
+   "time": 0,
+   "source": 16,
+   "primary": [
+    "Forearm grip",
+    "Upper trapezius"
+   ],
+   "secondary": [
+    "Glutes",
+    "Quadriceps",
+    "Calves"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Obliques",
+    "Spinal erectors"
+   ],
+   "equipment": "Two equally weighted kettlebells or dumbbells",
+   "dose": "20 sec carry · 40 sec rest",
+   "timerSeconds": 20,
+   "description": "Hold a weight in each hand at your sides. Walk tall at a steady pace on a clear, level path. Keep your shoulders level and the weights from swinging. Stop and set both down with control.",
+   "cue": "Walk tall · steady steps · weights quiet",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=sTMmmkAMWB8",
+   "new": true,
+   "note": "Suggested app interval. Use a load that lets you walk normally. This is loaded walking, so save it for when your knee tolerates it and follow any PT restrictions."
+  },
+  {
+   "id": "HM-01",
+   "name": "Easy walking warm-up",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Hips",
+    "Quadriceps"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Whole-body warm-up",
+   "description": "Walk on level ground at a comfortable pace only if walking does not increase pain or cause a limp. Skip if symptomatic.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "2–3 min",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 336 155\" role=\"img\" aria-label=\"Easy walking, alternating short steps with an upright torso\"><g transform=\"translate(0 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><path d=\"M12 122H154\" stroke=\"#cad8ce\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"28\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"79,73 62,96 53,118 61,118\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"78,42 79,73\" fill=\"none\" stroke=\"#235346\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"78,44 67,59 61,72\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"79,73 93,96 106,118 114,118\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Short, easy steps</text></g><g transform=\"translate(172 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><path d=\"M12 122H154\" stroke=\"#cad8ce\" stroke-width=\"2\"/><circle cx=\"79\" cy=\"28\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"79,73 96,92 110,118 117,118\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"78,42 79,73\" fill=\"none\" stroke=\"#235346\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"78,44 91,60 102,66\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"79,73 66,95 57,118 65,118\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Alternate feet</text></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "HM-02",
+   "name": "Straight-leg hip rotations",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Hip rotators"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Hip rotation",
+   "description": "Lie on your back with legs straight. Let the whole leg rotate gently inward and outward from the hip; kneecap and toes turn together. No pushing or twisting the knee.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "10 gentle reps each side",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 336 155\" role=\"img\" aria-label=\"Viewed from above, the straight thigh and foot turn inward and outward together\"><g transform=\"translate(0 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><circle cx=\"82\" cy=\"22\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"82,34 82,62\" fill=\"none\" stroke=\"#235346\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"65,38 62,70\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"99,38 102,70\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"90,65 90,113 91,120\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"74,65 74,111 85,120\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M62 84q12 12 24 0m-7 1 7-1-1 7\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Turn inward gently</text></g><g transform=\"translate(172 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><circle cx=\"82\" cy=\"22\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"82,34 82,62\" fill=\"none\" stroke=\"#235346\" stroke-width=\"11\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"65,38 62,70\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"99,38 102,70\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"90,65 90,113 91,120\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"74,65 74,111 63,120\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M86 84q-12 12-24 0m7 1-7-1 1 7\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Turn outward gently</text></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "HM-03",
+   "name": "Heel slides",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Hamstrings"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Knee flexion",
+   "description": "Lie on your back. Slide the heel toward your buttocks as far as comfortable, then return slowly. Keep toes and knee aligned.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "10 reps",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 340 145\" role=\"img\" aria-label=\"Heel slide: schematic movement\"><g fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(0,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"99\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"35,100 82,100 130,100 150,100\"/><polyline points=\"40,100 60,108 83,108\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Relaxed</text></g><g transform=\"translate(170,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"99\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"35,100 82,100 112,65 142,106\"/><polyline points=\"40,100 60,108 83,108\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Slide heel inward</text></g></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "HM-04",
+   "name": "Standing hip flexor stretch",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Hip flexors"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Hip extension",
+   "description": "Take a short staggered stance. Tuck the pelvis gently, squeeze the back-side glute, and shift slightly forward while keeping torso upright. No knee pain.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "2 × 20 sec each side",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 340 145\" role=\"img\" aria-label=\"Standing hip flexor stretch: schematic movement\"><g fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(0,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"80\" cy=\"21\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"80,35 80,67 48,110\"/><polyline points=\"80,67 115,110\"/><polyline points=\"80,35 100,65\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Stagger stance</text></g><g transform=\"translate(170,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"90\" cy=\"21\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"90,35 90,67 48,110\"/><polyline points=\"90,67 115,83 115,110\"/><polyline points=\"90,35 105,65\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Shift slightly</text></g></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "HM-05",
+   "name": "Heel-prop knee extension (optional)",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Posterior knee tissues"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Knee extension",
+   "description": "Only if full extension is limited. Rest heel on a rolled towel with knee unsupported, relax; do not push or add weight. Skip if painful.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "2 × 30 sec",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 336 155\" role=\"img\" aria-label=\"Lie on your back. A rolled towel supports the heel and leaves the knee free.\"><g transform=\"translate(0 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><path d=\"M12 116H154\" stroke=\"#cad8ce\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"98\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"34,106 71,107 111,106 139,105\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"139,105 145,94\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Lie back</text></g><g transform=\"translate(172 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><path d=\"M12 116H154\" stroke=\"#cad8ce\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"98\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"34,106 70,106 109,96 140,89\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"140,89 143,78\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><rect x=\"124\" y=\"93\" width=\"28\" height=\"22\" rx=\"10\" fill=\"#b2c7b5\" stroke=\"#527367\" stroke-width=\"2\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Support the heel</text></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "HM-06",
+   "name": "Clamshells",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Gluteus medius",
+    "Deep hip rotators"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Hip external rotation",
+   "description": "Lie on side, hips and knees comfortably bent. Keep feet together; raise top knee without pelvis rolling back. No resistance band initially.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "2 × 10 each side",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 336 155\" role=\"img\" aria-label=\"Side-lying clamshell with feet together as the top knee opens\"><g transform=\"translate(0 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><path d=\"M12 121H154\" stroke=\"#cad8ce\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"81\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"33,91 71,91 109,116 141,116\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"35,93 58,105 76,105\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"70,86 109,110 141,115\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Stack hips and knees</text></g><g transform=\"translate(172 0)\"><rect x=\"2\" y=\"2\" width=\"160\" height=\"150\" rx=\"14\" fill=\"#f0f5eb\"/><path d=\"M12 121H154\" stroke=\"#cad8ce\" stroke-width=\"2\"/><circle cx=\"21\" cy=\"81\" r=\"8\" fill=\"#dce9dd\" stroke=\"#235346\" stroke-width=\"2.5\"/><polyline points=\"33,91 71,91 109,116 141,116\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"35,93 58,105 76,105\" fill=\"none\" stroke=\"#76958a\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><polyline points=\"70,86 108,70 141,115\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M111 100v-19m-5 5 5-5 5 5\" fill=\"none\" stroke=\"#a54b2c\" stroke-width=\"2.4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"140\" text-anchor=\"middle\" font-family=\"system-ui,sans-serif\" font-size=\"12\" font-weight=\"600\" fill=\"#234b3d\">Open the top knee</text></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "HM-07",
+   "name": "Glute bridges",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Gluteus maximus"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Hip extension",
+   "description": "Lie on back, knees comfortably bent and feet flat. Contract glutes, lift hips gently, then lower slowly without arching lower back.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "2 × 12",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 340 145\" role=\"img\" aria-label=\"Bridge: schematic movement\"><g fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(0,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"99\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"35,100 82,100 112,65 142,106\"/><polyline points=\"40,100 60,108 83,108\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Start</text></g><g transform=\"translate(170,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"99\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"35,100 82,66 112,65 142,106\"/><polyline points=\"40,100 60,108 83,108\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Lift hips gently</text></g></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "HM-08",
+   "name": "Side-lying leg raises",
+   "time": 0,
+   "reps": 10,
+   "primary": [
+    "Gluteus medius",
+    "Gluteus minimus"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "pattern": "Hip abduction",
+   "description": "Lie on side, top leg straight and toes forward. Lift top leg slowly without rolling back; lower with control.",
+   "cue": "Pain-free, comfortable range",
+   "source": 17,
+   "dose": "2 × 12 each side",
+   "equipment": "None (optional towel)",
+   "visual": "<svg viewBox=\"0 0 340 145\" role=\"img\" aria-label=\"Side-lying leg raise: schematic movement\"><g fill=\"none\" stroke=\"#245c4a\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><g transform=\"translate(0,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"95\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"35,96 82,96 112,96 150,96\"/><polyline points=\"40,96 55,110 74,110\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Start</text></g><g transform=\"translate(170,0)\"><path d=\"M8 112H162\" stroke=\"#d5dbd4\" stroke-width=\"2\"/><circle cx=\"22\" cy=\"95\" r=\"10\" fill=\"#d6e6de\" stroke-width=\"3\"/><polyline points=\"35,96 82,96 112,70 145,43\"/><polyline points=\"82,96 112,96 150,96\"/><polyline points=\"40,96 55,110 74,110\"/><text x=\"85\" y=\"137\" text-anchor=\"middle\" font-size=\"11\" fill=\"#59695f\" stroke=\"none\">Lift top leg</text></g></g></svg>",
+   "regions": [
+    "legs"
+   ],
+   "note": "PT supplement; not a personalized rehabilitation prescription. Follow your clinician’s restrictions.",
+   "url": "https://health.cornell.edu/services/physical-therapy-massage/pt-exercise-videos",
+   "new": true,
+   "movementGuide": true
+  },
+  {
+   "id": "EMOM-01",
+   "name": "Kettlebell swing",
+   "time": 33,
+   "source": 19,
+   "primary": [
+    "Glutes",
+    "Hamstrings"
+   ],
+   "secondary": [
+    "Forearms"
+   ],
+   "stabilizers": [
+    "Abdominals",
+    "Spinal erectors"
+   ],
+   "description": "Hinge at the hips, then extend your hips to float the bell to about shoulder height.",
+   "cue": "Hinge at the hips, then extend your hips to float the bell to about shoulder height.",
+   "equipment": "One kettlebell",
+   "dose": "20 reps in a 60-second window",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=-Q__rFfECfA&t=33s",
+   "note": "Exercise and rep target from the spoken instructions. Timestamp is approximate."
+  },
+  {
+   "id": "EMOM-02",
+   "name": "Goblet squat",
+   "time": 42,
+   "source": 19,
+   "primary": [
+    "Quadriceps",
+    "Glutes"
+   ],
+   "secondary": [
+    "Adductors",
+    "Calves"
+   ],
+   "stabilizers": [
+    "Abdominals"
+   ],
+   "description": "Hold the bell close to your chest and squat through a range you can control.",
+   "cue": "Hold the bell close to your chest and squat through a range you can control.",
+   "equipment": "One kettlebell",
+   "dose": "15 reps in a 60-second window",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=-Q__rFfECfA&t=42s",
+   "note": "Exercise and rep target from the spoken instructions. Timestamp is approximate."
+  },
+  {
+   "id": "EMOM-03",
+   "name": "Kettlebell curl to press",
+   "time": 64,
+   "source": 19,
+   "primary": [
+    "Biceps",
+    "Deltoids",
+    "Triceps"
+   ],
+   "secondary": [
+    "Upper trapezius"
+   ],
+   "stabilizers": [
+    "Abdominals"
+   ],
+   "description": "Curl the bell under control, then press overhead. Keep your ribs down. The creator describes kneeling and offers a standing option.",
+   "cue": "Curl the bell under control, then press overhead.",
+   "equipment": "One kettlebell",
+   "dose": "10 reps in a 60-second window",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=-Q__rFfECfA&t=64s",
+   "note": "Exercise and rep target from the spoken instructions. Timestamp is approximate."
+  },
+  {
+   "id": "EMOM-04",
+   "name": "Close-grip kettlebell push-up",
+   "time": 92,
+   "source": 19,
+   "primary": [
+    "Triceps",
+    "Pectorals",
+    "Anterior deltoids"
+   ],
+   "secondary": [
+    "Serratus anterior"
+   ],
+   "stabilizers": [
+    "Abdominals"
+   ],
+   "description": "Keep your torso in one line and lower with control. If the bell can rock or tip, use floor push-ups instead. The creator also offers knee and wall push-ups.",
+   "cue": "Keep your torso in one line and lower with control.",
+   "equipment": "One stable kettlebell, or bodyweight for a variation",
+   "dose": "20 reps in a 60-second window",
+   "visual": "",
+   "url": "https://www.youtube.com/watch?v=-Q__rFfECfA&t=92s",
+   "note": "Exercise and rep target from the spoken instructions. Timestamp is approximate."
+  },
+  {
+   "id": "AM-01",
+   "name": "Pogo jumps",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Calves"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "30 sec",
+   "description": "Make small, springy hops with quiet landings.",
+   "cue": "Make small, springy hops with quiet landings.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-02",
+   "name": "Standing body twists",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Obliques",
+    "Upper back"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "30 sec",
+   "description": "Stand tall and let your arms swing loosely as your torso turns gently from side to side.",
+   "cue": "Stand tall and let your arms swing loosely as your torso turns gently from side to side.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-03",
+   "name": "Body waves",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Spinal erectors",
+    "Hamstrings",
+    "Shoulders"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "30 sec",
+   "description": "Fold forward with soft knees, then rise smoothly and reach overhead within a comfortable range.",
+   "cue": "Fold forward with soft knees, then rise smoothly and reach overhead within a comfortable range.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-04",
+   "name": "Elephant walks",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Hamstrings",
+    "Calves"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "10 reps per side",
+   "description": "From a forward fold, alternate gently bending one knee and straightening the other. Support your hands as needed.",
+   "cue": "From a forward fold, alternate gently bending one knee and straightening the other. Support your hands as needed.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-05",
+   "name": "Deep squat hold",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Glutes",
+    "Quadriceps",
+    "Adductors"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "30 sec",
+   "description": "Settle into a comfortable squat depth. Use support if helpful and keep the hold relaxed.",
+   "cue": "Settle into a comfortable squat depth. Use support if helpful and keep the hold relaxed.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-06",
+   "name": "Deep squat thoracic rotation",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Upper back",
+    "Obliques"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "5 reps per side",
+   "description": "From a comfortable squat, turn your chest and reach one arm up, then return to center.",
+   "cue": "From a comfortable squat, turn your chest and reach one arm up, then return to center.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-07",
+   "name": "Cossack squats",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Adductors",
+    "Glutes",
+    "Quadriceps"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "5 reps per side",
+   "description": "Take a wide stance and shift toward one leg as that knee bends. Return to center, then repeat.",
+   "cue": "Take a wide stance and shift toward one leg as that knee bends. Return to center, then repeat.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-08",
+   "name": "Standing pancake fold",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Hamstrings",
+    "Adductors"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "30 sec",
+   "description": "Stand wide, then hinge forward from the hips and let your hands rest where they reach comfortably.",
+   "cue": "Stand wide, then hinge forward from the hips and let your hands rest where they reach comfortably.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-09",
+   "name": "World’s greatest stretch",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Hip flexors",
+    "Adductors",
+    "Upper back"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "5 reps per side",
+   "description": "From a supported lunge, turn your chest toward the front leg and reach that side’s arm up.",
+   "cue": "From a supported lunge, turn your chest toward the front leg and reach that side’s arm up.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-10",
+   "name": "Cat–cow",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Spinal erectors",
+    "Abdominals"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "10 reps total",
+   "description": "On hands and knees, gently round your back and then ease into the opposite curve.",
+   "cue": "On hands and knees, gently round your back and then ease into the opposite curve.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-11",
+   "name": "Thread the needle",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Upper back",
+    "Rear deltoids"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "5 reps per side",
+   "description": "From hands and knees, slide one arm under your chest, then unwind without forcing the reach.",
+   "cue": "From hands and knees, slide one arm under your chest, then unwind without forcing the reach.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-12",
+   "name": "90/90 hip switches",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Hip rotators",
+    "Glutes"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "10 reps total",
+   "description": "Sit with bent knees and sweep them gently from side to side. Support yourself with your hands if needed.",
+   "cue": "Sit with bent knees and sweep them gently from side to side. Support yourself with your hands if needed.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-13",
+   "name": "90/90 folds",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Glutes",
+    "Hip rotators"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "5 reps per side",
+   "description": "From a 90/90 seat, hinge gently over the front leg and return upright. Avoid forcing the knee or hip.",
+   "cue": "From a 90/90 seat, hinge gently over the front leg and return upright. Avoid forcing the knee or hip.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-14",
+   "name": "Shoulder pass-throughs",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Shoulders",
+    "Pectorals"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "Light band or strap",
+   "dose": "5 reps total",
+   "description": "Take a wide grip on a light band or strap and arc it overhead within an easy range. The clip calls these shoulder dislocations.",
+   "cue": "Take a wide grip on a light band or strap and arc it overhead within an easy range. The clip calls these shoulder dislocations.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  },
+  {
+   "id": "AM-15",
+   "name": "Standing trunk twists",
+   "source": 20,
+   "time": 0,
+   "url": "https://x.com/LearnLoopz/status/2130563322340945984/video/1",
+   "primary": [
+    "Obliques",
+    "Upper back"
+   ],
+   "secondary": [],
+   "stabilizers": [],
+   "equipment": "None",
+   "dose": "5 reps total",
+   "description": "With arms out, rotate gently from side to side through a comfortable range.",
+   "cue": "With arms out, rotate gently from side to side through a comfortable range.",
+   "visual": "",
+   "note": "Dose from the on-screen label. The source link opens the full clip."
+  }
+ ],
+ "evidence": "English automatic captions / page transcripts, 2026-11-12. Video frames not inspected. Muscle targets and concise technique descriptions are editorial interpretations. Unknown variants marked provisional.",
+ "starter_routines": [
+  {
+   "id": "starter-seated-strength",
+   "name": "Seated strength",
+   "focus": "Shoulders · Arms · Seated resistance",
+   "rounds": 2,
+   "entries": [
+    {
+     "id": "WS-038",
+     "side": "4 each direction",
+     "mode": "reps",
+     "reps": 8,
+     "work": 24,
+     "rest": 45
+    },
+    {
+     "id": "WS-039",
+     "side": "Left",
+     "mode": "reps",
+     "reps": 8,
+     "work": 24,
+     "rest": 45
+    },
+    {
+     "id": "WS-039",
+     "side": "Right",
+     "mode": "reps",
+     "reps": 8,
+     "work": 24,
+     "rest": 45
+    },
+    {
+     "id": "WS-040",
+     "side": "Left",
+     "mode": "reps",
+     "reps": 6,
+     "work": 18,
+     "rest": 45
+    },
+    {
+     "id": "WS-040",
+     "side": "Right",
+     "mode": "reps",
+     "reps": 6,
+     "work": 18,
+     "rest": 45
+    }
+   ],
+   "note": "Seated resistance work, not a zero-load knee rehab plan. Use only if your PT permits it. Set weights on a secure surface within easy reach before sitting, or have someone hand them to you; avoid floor pickups and carrying while limping. Support your back for curls and presses and keep the affected leg comfortable. Use a moderate load with 3–4 reps in reserve; halos stay light. No foot pushing, rocking or breath-holding. Stop for knee pain or swelling, including later that day. Begin with one round; do the second only if comfortable. If prescribed strict non-weight-bearing, get specific clearance first.",
+   "notice": "Light halos + controlled resistance. No leg drive. Start with one round; review setup first."
+  },
+  {
+   "id": "starter-seated",
+   "name": "Seated upper-body reset",
+   "focus": "Seated · Gentle · No weights",
+   "rounds": 1,
+   "entries": [
+    {
+     "id": "WS-034",
+     "side": "3 forward + 3 backward",
+     "mode": "reps",
+     "reps": 6,
+     "work": 18,
+     "rest": 30
+    },
+    {
+     "id": "WS-035",
+     "side": "4 each arm",
+     "mode": "reps",
+     "reps": 8,
+     "work": 24,
+     "rest": 30
+    },
+    {
+     "id": "WS-036",
+     "side": "3 each arm",
+     "mode": "reps",
+     "reps": 6,
+     "work": 18,
+     "rest": 30
+    },
+    {
+     "id": "WS-037",
+     "side": "",
+     "mode": "time",
+     "reps": 5,
+     "work": 30,
+     "rest": 30
+    }
+   ],
+   "note": "Gentle seated movement, not a knee rehab plan. Ask your PT to check suitability if you have knee symptoms or activity restrictions. Use a stable chair with back support and a comfortable support for the affected leg. No weights, foot pushing, or forceful bracing. Stop for increasing knee pain; skip any uncomfortable move. Try one round first; the second is optional."
+  },
+  {
+   "id": "starter-12",
+   "name": "Everyday full body",
+   "focus": "Legs · hips · back · chest · shoulders",
+   "rounds": 3,
+   "entries": [
+    {
+     "id": "WS-003",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-028",
+     "side": "",
+     "mode": "reps",
+     "reps": 8,
+     "work": 24,
+     "rest": 30
+    },
+    {
+     "id": "WS-001",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-023",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-015",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    }
+   ],
+   "note": "A balanced circuit with a squat, a controlled hinge, a pull, a push, and a halo."
+  },
+  {
+   "id": "starter-upper",
+   "name": "Upper-body balance",
+   "focus": "Back · chest · shoulders · arms",
+   "rounds": 3,
+   "entries": [
+    {
+     "id": "WS-001",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-023",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-008",
+     "side": "Left",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-001",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-008",
+     "side": "Right",
+     "work": 30,
+     "rest": 30
+    }
+   ],
+   "note": "Two pulling slots balance the pushing work. Overhead presses are split evenly by side."
+  },
+  {
+   "id": "starter-20",
+   "name": "Full-body conditioning",
+   "focus": "Hips · legs · back · chest · shoulders",
+   "rounds": 4,
+   "entries": [
+    {
+     "id": "WS-018",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-001",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-003",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-023",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-015",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    }
+   ],
+   "note": "Includes swings: use this preset only if the hip hinge and swing are already familiar. It is not a race for reps."
+  },
+  {
+   "id": "starter-back",
+   "name": "Posterior-chain emphasis",
+   "focus": "Glutes · hamstrings · back · shoulders · grip",
+   "rounds": 3,
+   "entries": [
+    {
+     "id": "WS-028",
+     "side": "",
+     "mode": "reps",
+     "reps": 8,
+     "work": 24,
+     "rest": 30
+    },
+    {
+     "id": "WS-001",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-018",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-015",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-041",
+     "side": "",
+     "mode": "time",
+     "work": 20,
+     "rest": 40
+    }
+   ],
+   "note": "Practice the hinge with deadlifts, then pair rows and swings with shoulder control. Choose this routine if you already know the swing. Finish each round with a farmer’s carry when loaded walking is comfortable and within your activity restrictions."
+  },
+  {
+   "id": "starter-core",
+   "name": "Core-control mix",
+   "focus": "Trunk stability · grip · back · chest",
+   "rounds": 2,
+   "entries": [
+    {
+     "id": "WS-030",
+     "side": "",
+     "mode": "reps",
+     "reps": 12,
+     "work": 36,
+     "rest": 30
+    },
+    {
+     "id": "WS-029",
+     "side": "Left",
+     "mode": "time",
+     "work": 30,
+     "rest": 30,
+     "reps": 10
+    },
+    {
+     "id": "WS-001",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    },
+    {
+     "id": "WS-029",
+     "side": "Right",
+     "mode": "time",
+     "work": 30,
+     "rest": 30,
+     "reps": 10
+    },
+    {
+     "id": "WS-023",
+     "side": "",
+     "work": 30,
+     "rest": 30
+    }
+   ],
+   "note": "Alternate sides on dead bugs for six reps per side. Walk tall during each 30-second suitcase carry."
+  },
+  {
+   "id": "starter-hip-knee-daily",
+   "name": "Hip & knee · daily mobility",
+   "focus": "Gentle rotation · knee motion · hip flexors",
+   "rounds": 1,
+   "entries": [
+    {
+     "id": "HM-01",
+     "side": "",
+     "work": 120,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-02",
+     "side": "Left",
+     "work": 40,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-02",
+     "side": "Right",
+     "work": 40,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-03",
+     "side": "",
+     "work": 60,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-04",
+     "side": "Left",
+     "work": 20,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-04",
+     "side": "Right",
+     "work": 20,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-04",
+     "side": "Left",
+     "work": 20,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-04",
+     "side": "Right",
+     "work": 20,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-05",
+     "side": "",
+     "work": 30,
+     "rest": 10,
+     "mode": "time"
+    },
+    {
+     "id": "HM-05",
+     "side": "",
+     "work": 30,
+     "rest": 10,
+     "mode": "time"
+    }
+   ],
+   "note": "Move gently, not to the timer. Skip walking if limping and heel prop if extension is already normal. No pigeon, figure-four or forced twisting."
+  },
+  {
+   "id": "starter-hip-knee-strength",
+   "name": "Hip & knee · optional strength",
+   "focus": "Glutes · hip stability",
+   "rounds": 2,
+   "entries": [
+    {
+     "id": "HM-06",
+     "side": "Left",
+     "work": 40,
+     "rest": 15,
+     "mode": "time"
+    },
+    {
+     "id": "HM-06",
+     "side": "Right",
+     "work": 40,
+     "rest": 15,
+     "mode": "time"
+    },
+    {
+     "id": "HM-07",
+     "side": "",
+     "work": 45,
+     "rest": 15,
+     "mode": "time"
+    },
+    {
+     "id": "HM-08",
+     "side": "Left",
+     "work": 45,
+     "rest": 15,
+     "mode": "time"
+    },
+    {
+     "id": "HM-08",
+     "side": "Right",
+     "work": 45,
+     "rest": 15,
+     "mode": "time"
+    }
+   ],
+   "note": "Three nonconsecutive days weekly only if PT approves and symptoms are stable. Start with one round if needed; do not push through pain."
+  },
+  {
+   "id": "starter-kettlebell-emom",
+   "name": "30-minute kettlebell EMOM",
+   "focus": "Full body · Conditioning · One kettlebell",
+   "rounds": 6,
+   "entries": [
+    {
+     "id": "EMOM-01",
+     "side": "",
+     "mode": "emom",
+     "reps": 20,
+     "work": 60,
+     "rest": 0
+    },
+    {
+     "id": "EMOM-02",
+     "side": "",
+     "mode": "emom",
+     "reps": 15,
+     "work": 60,
+     "rest": 0
+    },
+    {
+     "id": "EMOM-03",
+     "side": "",
+     "mode": "emom",
+     "reps": 10,
+     "work": 60,
+     "rest": 0
+    },
+    {
+     "id": "EMOM-04",
+     "side": "",
+     "mode": "emom",
+     "reps": 20,
+     "work": 60,
+     "rest": 60
+    }
+   ],
+   "note": "Start each set on the minute. Tap Reps done to rest until the clock reaches zero. Minute five is a full rest. Use a manageable load and stop the set if your form deteriorates."
+  },
+  {
+   "id": "starter-morning-mobility",
+   "name": "10-minute morning mobility",
+   "focus": "Full body · Hips · Spine · Shoulders",
+   "rounds": 1,
+   "entries": [
+    {
+     "id": "AM-01",
+     "side": "",
+     "mode": "time",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-02",
+     "side": "",
+     "mode": "time",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-03",
+     "side": "",
+     "mode": "time",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-04",
+     "side": "Left",
+     "mode": "reps",
+     "work": 30,
+     "reps": 10,
+     "rest": 0
+    },
+    {
+     "id": "AM-04",
+     "side": "Right",
+     "mode": "reps",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-05",
+     "side": "",
+     "mode": "time",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-06",
+     "side": "Left",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 0
+    },
+    {
+     "id": "AM-06",
+     "side": "Right",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 10
+    },
+    {
+     "id": "AM-07",
+     "side": "Left",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 0
+    },
+    {
+     "id": "AM-07",
+     "side": "Right",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 10
+    },
+    {
+     "id": "AM-08",
+     "side": "",
+     "mode": "time",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-09",
+     "side": "Left",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 0
+    },
+    {
+     "id": "AM-09",
+     "side": "Right",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 10
+    },
+    {
+     "id": "AM-10",
+     "side": "",
+     "mode": "reps",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-11",
+     "side": "Left",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 0
+    },
+    {
+     "id": "AM-11",
+     "side": "Right",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 10
+    },
+    {
+     "id": "AM-12",
+     "side": "",
+     "mode": "reps",
+     "work": 30,
+     "reps": 10,
+     "rest": 10
+    },
+    {
+     "id": "AM-13",
+     "side": "Left",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 0
+    },
+    {
+     "id": "AM-13",
+     "side": "Right",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 10
+    },
+    {
+     "id": "AM-14",
+     "side": "",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 10
+    },
+    {
+     "id": "AM-15",
+     "side": "",
+     "mode": "reps",
+     "work": 15,
+     "reps": 5,
+     "rest": 0
+    }
+   ],
+   "note": "Follow the clip’s reps and holds. Reps are self-paced and the 10-second transitions are app defaults. This sequence includes hops, deep squats, loaded bodyweight lunges, bent-knee hip rotation and overhead reaches. Use Next to skip a movement that bothers you."
+  }
+ ],
+ "routine_guidance": "Assistant-designed starting templates, not creator protocols or rehabilitation plans. Each slot is 30 seconds of controlled work plus 30 seconds of rest/transition, including the final recovery. Stop a set before form deteriorates; unused work time can be rest. Warm-up and cooldown are extra. Choose a manageable load. Follow existing PT restrictions for loaded squats and hinges."
+}
