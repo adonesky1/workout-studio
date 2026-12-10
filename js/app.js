@@ -1795,7 +1795,7 @@ function boot() {
     render();
   }
   setInterval(onTick, 200);
-  if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
     // When an update takes over, reload once so the new design shows straight
     // away, but never in the middle of a workout.
     const hadController = !!navigator.serviceWorker.controller;
