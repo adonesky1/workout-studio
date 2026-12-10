@@ -5,7 +5,7 @@ import { sanitizeSvg, muscleMapSvg, mountPoseDemo, visualKind } from './svg.js';
 import { sound, wakeLock } from './platform.js';
 import { html, raw, icon, toast, announce } from './ui.js';
 
-const VERSION = '20.1.0';
+const VERSION = '20.1.1';
 const store = createStore();
 const view = document.getElementById('view');
 const navEl = document.getElementById('nav');
@@ -1471,7 +1471,11 @@ const actions = {
     go('#/workouts');
   },
   'pl-end': () => { closeSheet(); setSession(E.end(st.session.state, Date.now()), { userAction: true }); },
-  'pl-finish': () => { st.session = null; persistSession(); wakeLock.release(); go('#/workouts'); },
+  'pl-finish': () => {
+    st.session = null; persistSession(); wakeLock.release();
+    if (st.updatePending) { location.hash = '#/workouts'; location.reload(); return; }
+    go('#/workouts');
+  },
   'pl-repeat': () => { const ref = st.session.ref; st.session = null; startWorkout(ref); },
   'return-player': () => {
     if (store.settings().wakeLock) wakeLock.request();
@@ -1791,7 +1795,17 @@ function boot() {
   }
   setInterval(onTick, 200);
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
-    navigator.serviceWorker.register('./sw.js').catch(() => {});
+    // When an update takes over, reload once so the new design shows straight
+    // away, but never in the middle of a workout.
+    const hadController = !!navigator.serviceWorker.controller;
+    let reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadController || reloaded) return;
+      if (st.route.name === 'play' && st.session && st.session.state.phase !== 'done') { st.updatePending = true; return; }
+      reloaded = true;
+      location.reload();
+    });
+    navigator.serviceWorker.register('./sw.js', { updateViaCache: 'none' }).then((reg) => reg.update()).catch(() => {});
   }
   // Dev self-check: catalog integrity in the console.
   const rep = M.integrityReport();

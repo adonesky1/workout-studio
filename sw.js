@@ -1,6 +1,6 @@
 // Offline app shell. Cache-first for our own files; everything else
 // (YouTube embeds and thumbnails) goes straight to the network.
-const VERSION = 'ws-v20.1.0';
+const VERSION = 'ws-v20.1.1';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/model.js', './js/engine.js', './js/store.js', './js/svg.js', './js/ui.js', './js/platform.js', './js/catalog-data.js',
