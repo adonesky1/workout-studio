@@ -1,10 +1,10 @@
 // Offline app shell. Cache-first for our own files; everything else
 // (YouTube embeds and thumbnails) goes straight to the network.
-const VERSION = 'ws-v20.0.0';
+const VERSION = 'ws-v20.1.0';
 const SHELL = [
   './', './index.html', './styles.css', './manifest.webmanifest',
   './js/app.js', './js/model.js', './js/engine.js', './js/store.js', './js/svg.js', './js/ui.js', './js/platform.js', './js/catalog-data.js',
-  './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
+  './fonts/bricolage-grotesque.woff2', './icons/apple-touch-icon.png', './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png',
 ];
 
 self.addEventListener('install', (e) => {

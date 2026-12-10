@@ -5,7 +5,7 @@ import { sanitizeSvg, muscleMapSvg, mountPoseDemo, visualKind } from './svg.js';
 import { sound, wakeLock } from './platform.js';
 import { html, raw, icon, toast, announce } from './ui.js';
 
-const VERSION = '20.0.0';
+const VERSION = '20.1.0';
 const store = createStore();
 const view = document.getElementById('view');
 const navEl = document.getElementById('nav');
@@ -85,12 +85,25 @@ function refOf(r) {
   return `m:${r.id}`;
 }
 
+function prettyList(str) {
+  const parts = String(str).split(' · ').map((x) => x.trim()).filter(Boolean);
+  return parts.map((x, i) => (i === 0 ? x.charAt(0).toUpperCase() + x.slice(1) : (/^[A-Z]{2}/.test(x) ? x : x.charAt(0).toLowerCase() + x.slice(1)))).join(', ');
+}
+
 function routineFocus(r) {
-  if (r.focus) return r.focus;
+  if (r.focus) return prettyList(r.focus);
   const regions = new Set();
   r.entries.forEach((e) => { const ex = M.exerciseById.get(e.id); if (ex) M.muscleRegions(ex).regions.forEach((x) => regions.add(x)); });
   const names = { legs: 'Legs & hips', back: 'Back', chest: 'Chest', shoulders: 'Shoulders', arms: 'Arms', core: 'Core' };
-  return [...regions].map((x) => names[x] || x).join(' · ') || 'Custom routine';
+  return prettyList([...regions].map((x) => names[x] || x).join(' · ')) || 'Custom routine';
+}
+
+function effortFamily(r) {
+  const e = (M.STARTER_META[r.id]?.effort || '').toLowerCase();
+  if (e.includes('conditioning')) return 'cond';
+  if (e.includes('mobility') || e === 'gentle') return 'mob';
+  if (r.kind === 'mine') return 'mine';
+  return 'str';
 }
 
 function routineFacts(r) {
@@ -122,6 +135,7 @@ function render() {
     default: out = viewWorkouts();
   }
   view.className = `view view-${name}`;
+  resetThemeColor();
   view.innerHTML = String(out);
   renderFloat();
   mountDynamic(view);
@@ -190,8 +204,9 @@ function viewWorkouts() {
     </section>`;
   });
   return html`
-    ${header('Workouts', { actions: settingsBtn(), sub: greeting() })}
+    ${header('Workouts', { actions: settingsBtn(), sub: todayLabel() })}
     ${resumeBanner()}
+    ${anyFilter ? '' : todayHero()}
     ${quickRow()}
     <div class="filters" role="group" aria-label="Filter workouts">
       ${sel('duration', 'Duration', [['', 'Any length'], ['short', 'Up to 12 min'], ['medium', '12–22 min'], ['long', '22 min +']])}
@@ -203,9 +218,39 @@ function viewWorkouts() {
     <p class="fineprint">${M.catalog.routine_guidance}</p>`;
 }
 
-function greeting() {
+function todayLabel() {
+  return new Date().toLocaleDateString(undefined, { weekday: 'long', month: 'long', day: 'numeric' });
+}
+
+function todayPick() {
   const h = new Date().getHours();
-  return h < 12 ? 'Good morning. Pick a session and go.' : h < 18 ? 'Good afternoon. Pick a session and go.' : 'Good evening. Pick a session and go.';
+  if (h < 11) return { r: M.getStarter('starter-morning-mobility'), why: 'Ten easy minutes to wake up the hips, spine and shoulders.' };
+  const fav = store.favorites().map(routineByRef).find((x) => x && x.entries.length);
+  if (fav) return { r: fav, why: 'One of your favorites.' };
+  const rec = store.recents().map((x) => routineByRef(x.ref)).find((x) => x && x.entries.length);
+  if (rec) return { r: rec, why: 'Pick up where you left off.' };
+  return { r: M.getStarter('starter-12'), why: 'A balanced circuit: squat, hinge, pull, push and a halo.' };
+}
+
+function todayHero() {
+  const { r, why } = todayPick();
+  if (!r) return '';
+  const ref = refOf(r);
+  const { est } = routineFacts(r);
+  const mins = Math.round(est.seconds / 60);
+  return html`<section class="today fam-${effortFamily(r)}" aria-labelledby="today-h">
+    <p class="today-kicker">${new Date().getHours() < 11 ? 'Good morning' : 'Today’s pick'}</p>
+    <h2 id="today-h" class="today-name">${r.name}</h2>
+    <p class="today-why">${why}</p>
+    <div class="today-foot">
+      <p class="today-time"><span class="num">${est.approximate ? '≈' : ''}${mins}</span><span class="unit">min</span></p>
+      <p class="today-sets"><span class="num">${r.entries.length * r.rounds}</span><span class="unit">sets</span></p>
+      <div class="today-actions">
+        <a class="btn on-dark ghost" href="#/review/${ref}">Review</a>
+        <button type="button" class="btn on-dark solid" data-action="start" data-ref="${ref}" aria-label="Start ${r.name}">${icon('play')}<span>Start</span></button>
+      </div>
+    </div>
+  </section>`;
 }
 
 function resumeBanner() {
@@ -242,25 +287,21 @@ function quickRow() {
 function routineCard(r) {
   const ref = refOf(r);
   const meta = M.STARTER_META[r.id] || {};
-  const { eq, time } = routineFacts(r);
+  const { eq, est } = routineFacts(r);
   const fav = store.isFavorite(ref);
-  const effortClass = (meta.effort || 'custom').toLowerCase().split(' ').pop();
-  return html`<article class="card rcard">
+  const mins = Math.max(1, Math.round(est.seconds / 60));
+  return html`<article class="rcard fam-${effortFamily(r)}">
     <a class="rcard-main" href="#/review/${ref}">
-      <div class="rcard-top">
-        <span class="effort effort-${effortClass}">${meta.effort || 'Custom'}</span>
-        ${meta.origin === 'source' ? html`<span class="badge">From source</span>` : ''}
-      </div>
-      <h3>${r.name}</h3>
-      <p class="rcard-focus">${routineFocus(r)}</p>
-      <ul class="facts">
-        <li>${icon('clock', 'tiny')}${time}</li>
-        <li>${icon('bell', 'tiny')}${eq.join(' · ')}</li>
-        <li>${r.rounds > 1 ? `${r.rounds} rounds × ${r.entries.length}` : `${r.entries.length} moves`}</li>
-      </ul>
+      <span class="rcard-text">
+        <span class="rcard-effort">${meta.effort || 'Custom'}${meta.origin === 'source' ? html`<span class="src-dot">from source</span>` : ''}</span>
+        <h3>${r.name}</h3>
+        <span class="rcard-focus">${routineFocus(r)}</span>
+        <span class="rcard-meta">${eq.join(', ')}. ${r.rounds > 1 ? `${r.rounds} rounds of ${r.entries.length}` : `${r.entries.length} moves`}.</span>
+      </span>
+      <span class="rcard-time" aria-label="${est.approximate ? 'About ' : ''}${mins} minutes"><span class="num">${est.approximate ? html`<span class="approx">≈</span>` : ''}${mins}</span><span class="unit">min</span></span>
     </a>
     <div class="rcard-actions">
-      <button type="button" class="icon-btn" data-action="fav" data-ref="${ref}" aria-pressed="${fav}" aria-label="${fav ? 'Remove from favorites' : 'Add to favorites'}: ${r.name}">${icon(fav ? 'starOn' : 'star', fav ? 'gold' : '')}</button>
+      <button type="button" class="icon-btn fav" data-action="fav" data-ref="${ref}" aria-pressed="${fav}" aria-label="${fav ? 'Remove from favorites' : 'Add to favorites'}: ${r.name}">${icon(fav ? 'starOn' : 'star', fav ? 'gold' : '')}</button>
       <a class="btn ghost small" href="#/review/${ref}">Review</a>
       <button type="button" class="btn primary small" data-action="start" data-ref="${ref}" aria-label="Start ${r.name}">${icon('play')}<span>Start</span></button>
     </div>
@@ -657,19 +698,20 @@ function viewMine() {
 
 function mineCard(r) {
   const ref = `m:${r.id}`;
-  const { eq, time } = routineFacts(r);
+  const { eq } = routineFacts(r);
   const based = r.basedOn && M.starterById.get(r.basedOn);
   const fav = store.isFavorite(ref);
-  return html`<article class="card rcard">
+  const est = M.estimate(r);
+  const mins = Math.max(1, Math.round(est.seconds / 60));
+  return html`<article class="rcard fam-mine">
     <a class="rcard-main" href="#/review/${ref}">
-      <div class="rcard-top"><span class="effort effort-custom">Custom</span>${based ? html`<span class="muted small-text">from ${based.name}</span>` : ''}</div>
-      <h3>${r.name}</h3>
-      <p class="rcard-focus">${routineFocus(r)}</p>
-      <ul class="facts">
-        <li>${icon('clock', 'tiny')}${r.entries.length ? time : 'Empty'}</li>
-        ${eq.length ? html`<li>${icon('bell', 'tiny')}${eq.join(' · ')}</li>` : ''}
-        <li>${r.rounds} × ${r.entries.length} ${r.entries.length === 1 ? 'move' : 'moves'}</li>
-      </ul>
+      <span class="rcard-text">
+        <span class="rcard-effort">${based ? `Based on ${based.name}` : 'Your routine'}</span>
+        <h3>${r.name}</h3>
+        <span class="rcard-focus">${r.entries.length ? routineFocus(r) : 'No moves yet'}</span>
+        <span class="rcard-meta">${eq.length ? `${eq.join(', ')}. ` : ''}${r.rounds} ${r.rounds === 1 ? 'round' : 'rounds'} of ${r.entries.length}.</span>
+      </span>
+      ${r.entries.length ? html`<span class="rcard-time"><span class="num">${est.approximate ? html`<span class="approx">≈</span>` : ''}${mins}</span><span class="unit">min</span></span>` : ''}
     </a>
     <div class="rcard-actions">
       <button type="button" class="icon-btn" data-action="fav" data-ref="${ref}" aria-pressed="${fav}" aria-label="${fav ? 'Remove from favorites' : 'Add to favorites'}: ${r.name}">${icon(fav ? 'starOn' : 'star', fav ? 'gold' : '')}</button>
@@ -803,6 +845,7 @@ function startWorkout(ref) {
   const now = Date.now();
   const state = E.start(E.createSession(sets, { leadIn: settings.leadIn }), now);
   st.session = { ref, name: r.name, state, savedAt: now };
+  st.burstShown = false;
   st.formOpen = false;
   st.playerKey = '';
   st.lastCue = '';
@@ -836,7 +879,7 @@ function playerKey(s) {
   return `${s.i}|${s.phase}|${s.paused}|${s.statuses.join('')}|${st.formOpen}|${sound.enabled}`;
 }
 
-const PHASE_LABEL = { lead: 'Get ready', work: 'Work', rest: 'Rest', emomRest: 'Rest · rest of the minute', ready: 'Ready' };
+const PHASE_LABEL = { lead: 'Get ready', work: 'Work', rest: 'Rest', emomRest: 'Rest until the minute ends', ready: 'Ready' };
 
 function renderPlayer(force = false) {
   const ses = st.session;
@@ -852,6 +895,68 @@ function renderPlayer(force = false) {
   view.className = `view view-play`;
   view.innerHTML = String(s.phase === 'done' ? doneHTML(ses) : playerHTML(ses));
   updatePlayerClock();
+  const field = view.querySelector('.player, .done');
+  if (field) setThemeColor(getComputedStyle(field).backgroundColor);
+  if (s.phase === 'done' && !st.burstShown) {
+    st.burstShown = true;
+    const sum = E.summary(s);
+    if (sum.done > 0) chalkBurst(sum.done === sum.total ? 70 : 30);
+  }
+}
+
+function setThemeColor(color) {
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute('content', color));
+}
+
+function resetThemeColor() {
+  const dark = matchMedia('(prefers-color-scheme: dark)').matches;
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => {
+    m.setAttribute('content', (m.getAttribute('media') || '').includes('dark') ? '#121a16' : '#f3ede1');
+  });
+  void dark;
+}
+
+// A light tap on iPhone (Safari 18+ fires a haptic when a switch toggles).
+function haptic() {
+  const el = document.getElementById('haptic');
+  if (el) { try { el.click(); } catch { /* ignore */ } }
+}
+
+// Chalk-dust burst when a workout finishes. Skipped for reduced motion.
+function chalkBurst(n) {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.createElement('canvas');
+  c.className = 'burst-canvas';
+  c.setAttribute('aria-hidden', 'true');
+  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  c.width = innerWidth * dpr;
+  c.height = innerHeight * dpr;
+  document.body.appendChild(c);
+  const g = c.getContext('2d');
+  g.scale(dpr, dpr);
+  const colors = ['#f3ede1', '#ffffff', '#d4a64a', '#8fc7a8', '#1d4a3a'];
+  const ox = innerWidth / 2;
+  const oy = Math.min(200, innerHeight * 0.25);
+  const parts = Array.from({ length: n }, () => {
+    const a = Math.random() * Math.PI * 2;
+    const v = 3 + Math.random() * 7;
+    return { x: ox, y: oy, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 4, r: 2 + Math.random() * 5, c: colors[(Math.random() * colors.length) | 0], spin: Math.random() < 0.5 };
+  });
+  const t0 = performance.now();
+  const frame = (t) => {
+    const k = (t - t0) / 1400;
+    g.clearRect(0, 0, innerWidth, innerHeight);
+    parts.forEach((p) => {
+      p.vy += 0.28; p.vx *= 0.985; p.x += p.vx; p.y += p.vy;
+      g.globalAlpha = Math.max(0, 1 - k);
+      g.fillStyle = p.c;
+      g.beginPath();
+      if (p.spin) g.rect(p.x, p.y, p.r * 1.6, p.r * 0.7); else g.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+      g.fill();
+    });
+    if (k < 1) requestAnimationFrame(frame); else c.remove();
+  };
+  requestAnimationFrame(frame);
 }
 
 function playerHTML(ses) {
@@ -878,29 +983,32 @@ function playerHTML(ses) {
   } else if ((s.phase === 'work' || s.phase === 'emomRest') && set.mode === 'emom') {
     center = html`<div class="ring-reps">${s.phase === 'emomRest' ? html`${icon('check', 'tiny')} ${set.reps} reps done` : `${set.reps} reps`}</div><div class="ring-big" data-clock>0:00</div><div class="ring-sub">${s.phase === 'emomRest' ? 'until the next minute' : 'left in this minute'}</div>`;
   } else {
-    center = html`<div class="ring-big" data-clock>0:00</div><div class="ring-sub">${s.phase === 'work' ? `of ${M.formatClock(set.work * 1000)}` : s.phase === 'lead' ? 'starting soon' : 'rest'}</div>`;
+    center = s.phase === 'lead'
+      ? html`<div class="ring-big countdown" data-count>5</div><div class="ring-sub">Get into position</div>`
+      : html`<div class="ring-big" data-clock>0:00</div><div class="ring-sub">${s.phase === 'work' ? `of ${M.formatClock(set.work * 1000)}` : 'breathe easy'}</div>`;
   }
   const next = upIdx >= 0 ? s.sets[upIdx] : null;
   const nextEx = next && M.exerciseById.get(next.id);
   let nextLine;
-  if (s.phase === 'rest') nextLine = next ? html`Then round ${next.round} continues` : html`Last rest. You’re almost done.`;
-  else if (next) nextLine = html`<span class="muted">Up next${set.rest && s.phase !== 'lead' ? ` after ${set.rest}s rest` : ''}:</span> <strong>${nextEx.name}</strong>${next.side ? ` · ${next.side}` : ''} · ${target(next)}`;
+  if (s.phase === 'rest') nextLine = next ? html`<span class="muted">Set ${upIdx + 1} of ${s.sets.length}${next.round !== set.round ? `, the start of round ${next.round}` : ''}</span>` : html`<span class="muted">Final recovery. Tap Next to finish.</span>`;
+  else if (next) nextLine = html`<span class="muted">Up next${set.rest && s.phase !== 'lead' ? `, after ${set.rest}s rest` : ''}:</span> <strong>${nextEx.name}</strong>${next.side ? `, ${next.side.toLowerCase()}` : ''}, ${target(next)}`;
   else nextLine = html`<span class="muted">Final set${set.rest ? `, then ${set.rest}s recovery` : ''}.</span>`;
   const { regions } = M.muscleRegions(focusEx);
   return html`<div class="player phase-${phaseCls} ${s.paused ? 'is-paused' : ''}">
     <header class="pl-top">
       <button type="button" class="icon-btn" data-action="pl-exit" aria-label="Exit workout">${icon('close')}</button>
-      <div class="pl-count"><strong>${ses.name}</strong><span>Round ${set.round} of ${set.rounds} · Set ${s.i + 1} of ${s.sets.length}</span></div>
+      <div class="pl-count"><strong>${ses.name}</strong><span>Set ${s.i + 1} of ${s.sets.length}${set.rounds > 1 ? `, round ${set.round} of ${set.rounds}` : ''}</span></div>
       <button type="button" class="icon-btn" data-action="pl-sound" aria-pressed="${sound.enabled}" aria-label="${sound.enabled ? 'Mute sounds' : 'Turn sounds on'}">${icon(sound.enabled ? 'sound' : 'mute')}</button>
     </header>
     <div class="pl-bar" role="progressbar" aria-label="Sets finished" aria-valuemin="0" aria-valuemax="${s.sets.length}" aria-valuenow="${doneCount}">
       ${s.sets.map((x, k) => html`<span class="seg-${s.statuses[k]} ${k === s.i ? 'cur' : ''} ${k > 0 && x.round !== s.sets[k - 1].round ? 'newround' : ''}"></span>`)}
     </div>
     <main class="pl-main">
-      <p class="pl-phase">${s.paused ? 'Paused · ' : ''}${PHASE_LABEL[s.phase]}${s.phase === 'emomRest' ? '' : ''}</p>
-      <h1 class="pl-name">${showNextAsTitle && next ? html`<span class="pl-pre">Next</span> ${focusEx.name}` : focusEx.name}</h1>
+      <p class="pl-phase">${s.paused ? html`<span class="paused-stamp">Paused</span>` : ''}${s.phase === 'rest' && next ? 'Rest, then' : PHASE_LABEL[s.phase]}</p>
+      <h1 class="pl-name">${focusEx.name}</h1>
       <p class="pl-target">${focusSet.side ? html`<span class="side big">${focusSet.side}</span>` : ''}<span>${target(focusSet)}</span></p>
       <div class="ring-wrap">
+        ${(s.phase === 'rest' || s.phase === 'emomRest') && !s.paused ? html`<span class="breath" aria-hidden="true"></span>` : ''}
         <svg class="ring" viewBox="0 0 220 220" aria-hidden="true"><circle class="ring-track" cx="110" cy="110" r="98"/><circle class="ring-fill" data-ring cx="110" cy="110" r="98" pathLength="1000" stroke-dasharray="1000" stroke-dashoffset="0"/></svg>
         <div class="ring-center" role="timer" aria-live="off">${center}</div>
       </div>
@@ -937,6 +1045,17 @@ function updatePlayerClock() {
   if (clock && rem != null) clock.textContent = M.formatClock(rem);
   const el = view.querySelector('[data-elapsed]');
   if (el) el.textContent = `${M.formatElapsed(E.phaseElapsed(s, now))} elapsed`;
+  const count = view.querySelector('[data-count]');
+  if (count && rem != null) count.textContent = String(Math.max(1, Math.ceil(rem / 1000)));
+  if (rem != null && !s.paused) {
+    const sec = Math.ceil(rem / 1000);
+    const key = `${s.i}|${s.phase}|${sec}`;
+    if (sec >= 1 && sec <= 3 && key !== st.lastPulse) {
+      st.lastPulse = key;
+      const c = view.querySelector('.ring-center');
+      if (c) { c.classList.remove('pulse'); void c.offsetWidth; c.classList.add('pulse'); }
+    }
+  }
   const ring = view.querySelector('[data-ring]');
   if (ring) {
     let frac = 1;
@@ -953,9 +1072,9 @@ function doneHTML(ses) {
   const rounds = [...new Set(s.sets.map((x) => x.round))];
   return html`<div class="done">
     <div class="done-hero">
-      <div class="burst" aria-hidden="true">${icon(complete ? 'check' : 'sparkle')}</div>
-      <h1>${complete ? 'Workout complete' : 'Workout ended'}</h1>
-      <p class="muted">${ses.name} · ${M.formatElapsed(sum.activeMs)} active</p>
+      <div class="burst ${complete ? '' : 'partial'}" aria-hidden="true">${icon(complete ? 'check' : 'sparkle')}</div>
+      <h1>${complete ? 'Done.' : 'Ended early'}</h1>
+      <p class="done-sub">${complete ? `All ${sum.total} sets of ${ses.name}, in ${M.formatElapsed(sum.activeMs)}.` : `${sum.done} of ${sum.total} sets of ${ses.name}, in ${M.formatElapsed(sum.activeMs)}.`}</p>
     </div>
     <ul class="stats">
       <li class="st-done"><strong>${sum.done}</strong><span>completed</span></li>
@@ -966,7 +1085,7 @@ function doneHTML(ses) {
     <section class="done-list" aria-label="Every set">
       ${rounds.map((rn) => html`<h2 class="h-small">Round ${rn}</h2><ul class="statuslist">${s.sets.map((x, k) => (x.round !== rn ? '' : html`<li class="sl-${s.statuses[k]}">
         <span class="sl-icon" aria-hidden="true">${icon(s.statuses[k] === 'done' ? 'check' : s.statuses[k] === 'skipped' ? 'skip' : s.statuses[k] === 'partial' ? 'clock' : 'close')}</span>
-        <span class="sl-name">${M.exerciseById.get(x.id).name}${x.side ? ` · ${x.side}` : ''}</span>
+        <span class="sl-name">${M.exerciseById.get(x.id).name}${x.side ? html`<span class="muted">, ${x.side.toLowerCase()}</span>` : ''}</span>
         <span class="sl-status">${label[s.statuses[k]]}</span>
       </li>`))}</ul>`)}
     </section>
@@ -990,6 +1109,7 @@ function setSession(state, { userAction = false } = {}) {
 function cue(prev, next, userAction = false) {
   const changed = !prev || prev.i !== next.i || prev.phase !== next.phase;
   if (!changed) return;
+  haptic();
   const set = next.sets[next.i];
   const ex = set && M.exerciseById.get(set.id);
   if (next.phase === 'done') { sound.finish(); announce('Workout finished'); return; }
@@ -1266,6 +1386,7 @@ const actions = {
     store.setFavorite(ref, on);
     toast(on ? 'Added to favorites' : 'Removed from favorites', { duration: 2000 });
     render();
+    if (on) document.querySelectorAll(`[data-action="fav"][data-ref="${CSS.escape(ref)}"]`).forEach((b) => b.classList.add('pop'));
   },
   start: (el) => {
     if (st.session && st.session.state.phase !== 'done') {
@@ -1334,7 +1455,7 @@ const actions = {
   'tw-reset': (el) => { const t = timerState(el.dataset.key, 30); t.startAt = null; t.acc = 0; refreshTimerWidget(el.dataset.key); },
 
   // player
-  'pl-primary': () => setSession(E.primary(st.session.state, Date.now()), { userAction: true }),
+  'pl-primary': () => { haptic(); setSession(E.primary(st.session.state, Date.now()), { userAction: true }); },
   'pl-pause': () => setSession(E.togglePause(st.session.state, Date.now()), { userAction: true }),
   'pl-next': () => setSession(E.next(st.session.state, Date.now()), { userAction: true }),
   'pl-prev': () => setSession(E.previous(st.session.state, Date.now()), { userAction: true }),

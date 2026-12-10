@@ -37,3 +37,11 @@ _Session: 2026-12-10. Source: "Workout Studio / Rebuild Prompt" PDF (v19 snapsho
 - iOS can't run timers or play sounds while the app is in the background or the phone is locked; the clock catches up when you return.
 - Routines live in one browser's storage. On iPhone, the Home Screen app's storage is separate from Safari's, so use export/import to move routines between them.
 - YouTube thumbnails and embeds need a network connection; everything else works offline once loaded.
+
+## Design pass 2 (v20.1, 2026-12-10): "more delightful"
+- **Type:** Bricolage Grotesque (self-hosted, OFL; `fonts/`) for headings, names and all big numerals, condensed (`font-stretch` 75–92%). The system font stays for body text so iOS Dynamic Type works.
+- **Palette:** chalk `#f3ede1`, forest `#1d4a3a`, iron `#1a241f`, brass `#c4912f` (favorites, get-ready), sage `#dfe8dc` (rest). Clay `#a64b2a` is reserved for PT and warning callouts.
+- **Signature move:** the player fills the whole screen with the phase: forest for work, sage for rest (with an 8s breathing pulse), brass for get-ready, slate for paused. `theme-color` follows the phase.
+- **Home:** a "Today's pick" panel (morning mobility before 11am, then a favorite, then the last-used routine, then Everyday full body). Routine cards have a colored edge by type (strength, conditioning, mobility, custom) and a large minutes readout.
+- **Touches:** the last 3 seconds pulse, the get-ready count is a big single digit, a chalk-dust burst when you finish (skipped for reduced motion), a pop when you favorite, a haptic tick on phase changes and primary taps (Safari 18+ switch-input trick; silently does nothing elsewhere).
+- **Copy:** dropped all-caps labels and "a · b · c" meta strings in favor of plain sentence-case lists.
